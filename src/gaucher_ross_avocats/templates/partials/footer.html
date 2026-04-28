@@ -1,0 +1,47 @@
+{% load static i18n %}
+
+{% get_current_language as LANGUAGE_CODE %}
+
+<div class="footer-inner">
+
+    <div class="footer-inner-column">
+        <h3 class="image-container">
+            <span class="hidden">Gaucher Ross Avocats</span>
+            {% with 'svg/logo_'|add:LANGUAGE_CODE|add:'.svg' as logo_svg %}
+                {% include logo_svg %}
+            {% endwith %}
+        </h3>
+    </div>
+
+    <div class="footer-inner-column footer-contact">
+        <h2 class="title">{% trans 'Contact us' %}</h2>
+        <h3 class="subtitle">{% trans 'We are here<br> to help' %}</h3>
+
+        <p>{% trans '1100, boul. Guillaume-Couture, office 200' %}<br>{% trans 'Lévis QC G6W 0R8' %}</p>
+        <p>{% trans '9855, rue Colbert' %}<br>{% trans 'Montréal QC H1J 1Z9' %}</p>
+        <p><a href="tel:4185732929" aria-label="{% trans 'Contact us by phone' %}">{% trans '418-573-2929' %}</a></p>
+        <p><a href="mailto:info@gaucher-ross.com" aria-label="{% trans 'Contact us by email' %}">info@gaucher-ross.com</a></p>
+        {% include 'partials/social_links.html' %}
+        <p>
+            <a class="privacy-policy-link" href="{% url 'privacy-policy' %}" aria-label="{% trans 'Go to our privacy policy' %}">
+                {% trans 'Privacy Policy' %}
+            </a>
+            <span>|</span>
+            <button id="cookie-button">{% trans 'Cookie settings' %}</button>
+        </p>
+    </div>
+</div>
+
+<div class="copyrights-notice">
+    <p>
+        {% now "Y" as current_year %}
+        {% blocktrans %}Gaucher Ross Avocats © {{ current_year }} - All rights reserved{% endblocktrans %}
+    </p>
+    <span class="separator"></span>
+    <p>
+        {% trans 'Designed by ' %}
+        <a href="http://www.behance.net/lauraroullier" aria-label="{% trans "Visit Laura's Behance page" %}">Laura Roullier</a>
+        {% trans ' and developped by ' %}
+        <a href="https://maximeclaveau.com" aria-label="{% trans "Visit Maxime's Website" %}">Maxime Claveau</a>
+    </p>
+</div>

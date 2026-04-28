@@ -1,0 +1,125 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+
+{% block head %}
+  <link rel="stylesheet" href="{% static 'css/blog.css' %}">
+  <script type="text/javascript" defer="defer" src="{% static 'js/blog.js' %}"></script>
+  <title>{% trans "Our blog articles - Gaucher Ross" %}</title>
+{% endblock %}
+
+{% block header %}
+  {% include 'partials/navbar.html' with class="scrolled spacer" %}
+{% endblock %}
+
+{% block content %}
+  <div class="container column-center">
+    <h1 class="text-center h1-small">
+      {% if LANGUAGE_CODE == "fr" %}
+        Le saviez-vous?
+      {% else %}
+        Did you know?
+      {% endif %}
+    </h1>
+
+    <div class="">
+      <div class="category-menu">
+        <div class="category-buttons">
+          <button data-category="all">
+            {% if LANGUAGE_CODE == "fr" %}Tous{% else %}All{% endif %}
+          </button>
+          <button data-category="litigation_conflict">
+            {% if LANGUAGE_CODE == "fr" %}Litiges et résolutions de conflits{% else %}Litigation and conflict resolution{% endif %}
+          </button>
+          <button data-category="disciplinary_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit disciplinaire{% else %}Disciplinary law{% endif %}
+          </button>
+          <button data-category="administrative_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit administratif{% else %}Administrative law{% endif %}
+          </button>
+          <button data-category="family_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit de la famille{% else %}Family law{% endif %}
+          </button>
+          <button data-category="real_estate_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit immobilier{% else %}Real estate law{% endif %}
+          </button>
+          <button data-category="labour_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit du travail{% else %}Labour law{% endif %}
+          </button>
+          <button data-category="corporate_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit des affaires{% else %}Corporate law{% endif %}
+          </button>
+          <button data-category="immigration_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit de l'immigration{% else %}Immigration Law{% endif %}
+          </button>
+          <button data-category="succession_law">
+            {% if LANGUAGE_CODE == "fr" %}Droit successoral{% else %}Succession Law{% endif %}
+          </button>
+          <button data-category="estate_litigation">
+            {% if LANGUAGE_CODE == "fr" %}Litige successoral{% else %}Estate Litigation{% endif %}
+          </button>
+          <button data-category="other">
+            {% if LANGUAGE_CODE == "fr" %}Autre{% else %}Other{% endif %}
+          </button>
+        </div>
+
+        <!-- mobile menu -->
+        <div class="category-select">
+          <select id="categoryDropdown">
+            <option value="all">
+              {% if LANGUAGE_CODE == "fr" %}Tous{% else %}All{% endif %}
+            </option>
+            <option value="litigation_conflict">
+              {% if LANGUAGE_CODE == "fr" %}Litiges et résolutions de conflits{% else %}Litigation and conflict resolution{% endif %}
+            </option>
+            <option value="disciplinary_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit disciplinaire{% else %}Disciplinary law{% endif %}
+            </option>
+            <option value="administrative_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit administratif{% else %}Administrative law{% endif %}
+            </option>
+            <option value="family_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit de la famille{% else %}Family law{% endif %}
+            </option>
+            <option value="real_estate_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit immobilier{% else %}Real estate law{% endif %}
+            </option>
+            <option value="labour_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit du travail{% else %}Labour law{% endif %}
+            </option>
+            <option value="corporate_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit des affaires{% else %}Corporate law{% endif %}
+            </option>
+            <option value="immigration_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit de l'immigration{% else %}Immigration law{% endif %}
+            </option>
+            <option value="succession_law">
+              {% if LANGUAGE_CODE == "fr" %}Droit successoral{% else %}Succession law{% endif %}
+            </option>
+            <option value="estate_litigation">
+              {% if LANGUAGE_CODE == "fr" %}Litige successoral{% else %}Estate Litigation{% endif %}
+            </option>
+            <option value="other">
+              {% if LANGUAGE_CODE == "fr" %}Autre{% else %}Other{% endif %}
+            </option>
+          </select>
+        </div>
+      </div>
+
+      <ul class="list-container">
+        {% for article in articles %}
+          <li data-category="{{ article.category }}">
+            {% include 'blog/partials/card-blog.html' with article=article %}
+          </li>
+        {% endfor %}
+        <p id="empty-message" class="article-description" style="display: none;">
+          {% if LANGUAGE_CODE == "fr" %}
+            Aucun article pour le moment.
+          {% else %}
+            No article at the moment.
+          {% endif %}
+        </p>
+      </ul>
+    </div>
+  </div>
+{% endblock %}

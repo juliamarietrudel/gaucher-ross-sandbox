@@ -1,0 +1,9 @@
+// Styles for the index page
+@import '../../node_modules/leaflet/dist/leaflet';
+@import '../../node_modules/leaflet-gesture-handling/dist/leaflet-gesture-handling';
+
+@import 'main';
+
+@import '_partials/navbar';
+@import '_partials/contact';
+@import '_partials/footer';

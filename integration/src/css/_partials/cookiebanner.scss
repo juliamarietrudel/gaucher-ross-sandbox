@@ -1,0 +1,168 @@
+// Cookie banner
+
+@use '../variables';
+
+// --- COPYRIGHTS NOTICE ---
+// Original code by sinnwerkstatt
+// Source: https://github.com/sinnwerkstatt/django-cookiebanner
+// License: GPLv3
+
+#cookie-button {
+    border: none;
+    background-color: transparent;
+    padding: 0;
+    font-weight: bold;
+    color: variables.$color-text-light;
+
+    &:hover {
+        cursor: pointer;
+        text-decoration: underline;
+    }
+}
+
+#cookiebanner-modal {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: hsla(0, 0%, 0%, .5);
+    max-width: 50rem;
+    font-family: Roboto, sans-serif;
+    color: variables.$color-text-dark;
+    opacity: 1;
+
+    transition: opacity 0.3s ease-out;
+
+    &.hidden {
+        opacity: 0;
+    }
+
+    p {
+        margin: 0 0 0.2em;
+    }
+
+    #cookiebanner-modal-dialog {
+        background: white;
+        box-shadow: 0 0 20px 8px #000;
+    }
+
+    #cookiebanner-modal-header {
+        padding: 1rem;
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+    #cookiebanner-modal-title {
+        margin: 0 0 0.4rem;
+    }
+
+    #cookiebanner-modal-body {
+        padding: 1rem;
+        max-height: 15rem;
+        overflow-y: scroll;
+
+        a {
+            font-size: 1rem;
+        }
+    }
+
+    #cookiebanner-modal-footer {
+        padding: 0.5rem;
+        border-top: 1px solid #e5e5e5;
+        text-align: right;
+    }
+
+    .cookiebanner-h4 {
+        display: inline-block;
+        margin: 0.56em 0;
+    }
+
+    .cookiebanner-collapse {
+        display: none;
+    }
+
+    .cookiebanner-collapse.show {
+        display: block;
+    }
+
+    .cookiebanner-modal-table {
+        font-size: 0.9rem;
+        font-style: italic;
+    }
+
+    .cookiebanner-modal-table td {
+        padding: 0.1em 0.2em 0.1em;
+    }
+
+    /* The switch - the box around the slider */
+    .switch {
+        font-size: 1rem;
+        vertical-align: middle;
+        position: relative;
+        display: inline-block;
+        width: 2.5em;
+        height: 1.375em;
+        margin: 0 0.3125em 0.3125em 0;
+    }
+
+    /* Hide default HTML checkbox */
+    .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+    /* The slider */
+    .slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #ccc;
+        transition: transform 400ms, background-color 400ms;
+    }
+
+    .slider:before {
+        position: absolute;
+        content: "";
+        height: 1.125em;
+        width: 1.125em;
+        left: 0.125em;
+        bottom: 0.125em;
+        background-color: white;
+        transition: transform 400ms;
+    }
+
+    input:checked + .slider {
+        background-color: variables.$color-main;
+    }
+
+    input:checked:disabled + .slider {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+
+    input:focus + .slider {
+        box-shadow: 0 0 1px variables.$color-main;
+    }
+
+    input:checked + .slider:before {
+        transform: translateX(1.125em);
+    }
+
+    input[type="submit"] {
+        cursor: pointer;
+        padding: 0.75rem 1.75rem;
+        margin: 0.5rem;
+
+        @media screen and (width <= $sm-screen) {
+            font-size: 1.25rem;
+        }
+    }
+}

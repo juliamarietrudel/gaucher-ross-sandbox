@@ -1,0 +1,11 @@
+// Styles for the 404 page
+@import 'main';
+
+@import '_partials/navbar';
+@import '_partials/footer';
+
+.not-found {
+    color: $color-text-dark;
+    text-align: center;
+    padding: 3rem 2rem;
+}

@@ -1,0 +1,64 @@
+.card-blog {
+  border: 1px solid $color-form-inputs;
+  display: flex;
+  // background-color: $color-text-light;
+  background-color: $color-main;
+  height: 220px;
+
+  img {
+    width: 50%;
+  }
+
+  h1 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+    color: $color-main;
+    color: $color-text-light;
+    font-family: 'Montserrat';
+    padding: 0.2em 0 2em 0;
+  }
+
+  .card-content {
+    margin: 0.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    // background-color: $color-text-light;
+    background-color: $color-main;
+  }
+
+  .article-description {
+    color: $color-main;
+    color: $color-text-light;
+    font-size: 0.7em;
+  }
+
+  .article-category {
+    color: $color-secondary;
+    color: $color-text-light;
+    font-size: 0.8rem;
+  }
+}
+
+.card-decoration:hover {
+  text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+  .card-blog {
+    .card-content {
+      padding: 1em;
+    }
+
+    h1 {
+      font-size: 1.1rem;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .card-content {
+    padding: 0.5em;
+  }
+}

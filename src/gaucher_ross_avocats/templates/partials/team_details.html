@@ -1,0 +1,53 @@
+{% load static i18n %}
+
+{% get_current_language as LANGUAGE_CODE %}
+
+<section id="{% trans 'team-details' context 'slug' %}" class="anchor">
+
+    <div class="team-details-carousel splide" data-splide='{"start":"{{ selected_index }}"}' aria-label="{% trans 'Team members details carousel' %}">
+        <div class="splide__arrows ">
+            <button class="splide__arrow--prev">
+                <span>{% include "svg/arrow-right.svg" %}</span>
+            </button>
+            <button class="splide__arrow--next">
+                <span>{% include "svg/arrow-right.svg" %}</span>
+            </button>
+        </div>
+
+        <ul class="splide__pagination"></ul>
+
+        <div class="splide__track">
+            <h2 class="hidden">{% trans 'Our team' %}</h2>
+	    	<ul class="splide__list members">
+                {% for member in team_members %}
+                    <li class="splide__slide member" data-slug="{{ member.slug }}">
+                        <div class="member-details-column image-container">
+                            <img src="{{ member.presentation_image.url }}" alt="{% trans 'Photo of the team member' %} {{ member.firstname }} {{ member.lastname }}" width="900" height="960" loading="lazy" >
+                        </div>
+                        <div class="member-details-column details-container">
+                            <h3 class="title">
+                                {% if member.title %}<span class="member-title">{{ member.title }}</span>{% endif %}
+                                {{ member.firstname }} {{ member.lastname }}
+                            </h3>
+
+                            <span class="separator"></span>
+
+                            <div class="presentation">
+                                {% if LANGUAGE_CODE == 'fr' %}
+                                    {{ member.presentation_fr | safe | linebreaks }}
+                                {% elif LANGUAGE_CODE == 'en' %}
+                                    {{ member.presentation_en | safe | linebreaks }}
+                                {% endif %}
+
+                            </div>
+
+                            <a href="mailto:info@gaucher-ross.com" class="button-dark">&gt {% trans 'Get in touch' %}</a>
+                        </div>
+	    		    </li>
+                {% endfor %}
+	    	</ul>
+        </div>
+    </div>
+
+
+</section>

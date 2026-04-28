@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'css/500.css' %}">
+{% endblock %}
+
+{% block header %}
+    {% include 'partials/navbar.html' with class="scrolled spacer" %}
+{% endblock %}
+
+{% block content %}
+    <section class="server-error">
+        <h2>{% trans '500 - server error' %}</h2>
+        <h3>{% trans 'Sorry, the server had an error. Please try again later.' %}</h3>
+    </section>
+{% endblock %}

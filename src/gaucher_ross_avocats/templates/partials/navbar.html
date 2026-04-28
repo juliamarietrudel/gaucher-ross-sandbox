@@ -1,0 +1,69 @@
+{% load static i18n utils %}
+
+{% get_current_language as LANGUAGE_CODE %}
+{% get_site_contents as site_contents %}
+
+<div id="logo-nav-container" class="{% if class %}{{ class }}{% endif %}">
+    <div class="logo-container">
+        <a href="{% url 'index' %}" aria-label="{% trans 'Return to home page' %}">
+            <h1 class="hidden">{% trans "Gaucher Ross - Cabinet d'avocats" %}</h1>
+            {% with 'svg/logo_'|add:LANGUAGE_CODE|add:'.svg' as logo_svg %}
+                <span aria-label="{% trans 'Logo' %}">
+                    {% include logo_svg %}
+                </span>
+            {% endwith %}
+        </a>
+    </div>
+    <nav>
+        <input class="hamburger-toggle" type="checkbox" id="hamburger-toggle" autocomplete="off"/>
+        <label class="hamburger-icon" for="hamburger-toggle" aria-label="{% trans 'Open the mobile menu' %}">
+            <span class="hamburger-slice"></span>
+        </label>
+
+        <ul class="nav-items" aria-label="Main menu">
+          {% for label, link, model in site_contents.menu.items %}
+              {% if not model or model.exists %}
+                  <li class="nav-item">
+                      {% if link == 'blog' %}
+                          <a href="{% url 'blog-index' %}"
+                            aria-label="{% blocktrans %}Go to {{ label }} section{% endblocktrans %}">
+                              {{ label|upper }}
+                          </a>
+                      {% else %}
+                          <a href="{% if request.resolver_match.url_name != 'index' %}{% url 'index' %}{% endif %}#{{ link }}"
+                            aria-label="{% blocktrans %}Go to {{ label }} section{% endblocktrans %}">
+                              {{ label|upper }}
+                          </a>
+                      {% endif %}
+                  </li>
+              {% endif %}
+          {% endfor %}
+            <li class="nav-item lang-selection">
+                {% get_current_language as LANGUAGE_CODE %}
+                {% get_available_languages as LANGUAGES %}
+                {% get_language_info_list for LANGUAGES as languages %}
+                {% for language in languages reversed %}
+                    <form action="{% url 'set_language' %}" method="post" class="language-selection-form">
+                        {% csrf_token %}
+                        <input name="next" type="hidden" value="{{ request.get_full_path }}" />
+                        <input name="language" type="hidden" value="{{ language.code }}" />
+                        <input type="submit" value="{{ language.code|upper }}" class="lang-button {% if LANGUAGE_CODE == language.code %}lang-selected{% endif %}"
+                            aria-label="{% blocktrans with lang=language.name_translated %}Change language to {{ lang }}{% endblocktrans %}"
+                        />
+                    </form>
+                    {% if not forloop.last %}
+                        <span class="lang-separator"></span>
+                    {% endif %}
+                {% endfor %}
+            </li>
+            <li class="nav-item nav-item-mobile">
+                <p>1100, boul. Guillaume-Couture,</p>
+                <p>bureau 200</p>
+                <p>Lévis QC G6W 0R8</p>
+                <a href="tel:5146019418" aria-label="{% trans 'Contact us by phone' %}">514 601-9418</a>
+                <a href="mailto:info@gaucher-ross.com" aria-label="{% trans 'Contact us by email' %}">info@gaucher-ross.com</a>
+                {% include 'partials/social_links.html' %}
+            </li>
+        </ul>
+    </nav>
+</div>

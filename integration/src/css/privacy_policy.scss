@@ -1,0 +1,23 @@
+// Privacy policy page
+
+@import 'main';
+
+@import '_partials/navbar';
+@import '_partials/footer';
+
+#privacy-policy, #politique-confidentialite {
+    color: $color-text-dark;
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem 2rem;
+
+    p, li {
+        margin: 2rem 0;
+    }
+
+    ol {
+        list-style: none;
+        padding-left: 0;
+    }
+}
+

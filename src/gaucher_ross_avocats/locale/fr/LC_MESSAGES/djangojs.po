@@ -1,0 +1,53 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-13 12:15-0400\n"
+"PO-Revision-Date: 2025-08-27 13:39-0400\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: integration/build/js/index.js:11929
+#: integration/src/js/partials/contact.js:103
+msgid "1100, boul. Guillaume-Couture, office 200"
+msgstr "1100, boul. Guillaume-Couture, bureau 200"
+
+#: integration/build/js/index.js:11929
+#: integration/src/js/partials/contact.js:103
+msgid "Lévis QC G6W 0R8"
+msgstr "Lévis QC G6W 0R8"
+
+#: integration/build/js/index.js:11934
+#: integration/src/js/partials/contact.js:108
+msgid "9855, rue Colbert"
+msgstr "9855, rue Colbert"
+
+#: integration/build/js/index.js:11934
+#: integration/src/js/partials/contact.js:108
+msgid "Montréal QC H1J 1Z9"
+msgstr "Montréal QC H1J 1Z9"
+
+#: integration/build/js/index.js:11947
+#: integration/src/js/partials/contact.js:123
+msgid "Our office location"
+msgstr "Emplacement de nos bureaux"
+
+#~ msgid "85 Rue Belvédère N, office 200"
+#~ msgstr "85 Rue Belvédère N, bureau 200"
+
+#~ msgid "Sherbrooke QC J1H 4A7"
+#~ msgstr "Sherbrooke QC J1H 4A7"
+
+#~ msgid "Follow this link to get directions"
+#~ msgstr "Suivre ce lien pour obtenir des indications"

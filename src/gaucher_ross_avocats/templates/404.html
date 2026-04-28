@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'css/404.css' %}">
+{% endblock %}
+
+{% block header %}
+    {% include 'partials/navbar.html' with class="scrolled spacer" %}
+{% endblock %}
+
+{% block content %}
+    <section class="not-found">
+        <h2>{% trans '404 error - page not found' %}</h2>
+        <h3>{% trans 'Sorry, this page does not exist' %}</h3>
+
+        <p><a href="{% url 'index' %}">{% trans 'Clic here to return to home page' %}</a></p>
+    </section>
+{% endblock %}

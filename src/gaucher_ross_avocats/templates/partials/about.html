@@ -1,0 +1,16 @@
+{% load static i18n %}
+
+<section id="{% trans 'about' context "slug" %}" class="anchor">
+    <div class="about-column about-content-container">
+        <h2>{% trans 'Our History<br> and Our Values' %}</h2>
+
+        <p>{% trans 'At Gaucher Ross, we are litigation experts. Born from the bold vision of seasoned lawyers, we push the boundaries of law with innovation and efficiency.' %}</p>
+        <p>{% trans 'Our mission: to protect your interests with unwavering passion and unwavering rigour. Each case is unique, and our tailor-made strategies guarantee you unstoppable representation whether in negotiation or in court.' %}</p>
+        <p>{% trans 'Gaucher Ross is the combination of experience and determination to make your rights triumph.' %}</p>
+        <a class="button-dark" href="#{% trans 'contact' context "slug" %}">&gt {% trans 'Talk to a lawyer' %}</a>
+    </div>
+
+    <div class="about-column about-image-container">
+        <img id="logo" src="{% static 'images/photo_associes.jpg' %}" alt="{% trans 'Partners photo' %}" width="675" height="675">
+    </div>
+</section>

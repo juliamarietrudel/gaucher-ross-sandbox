@@ -1,0 +1,327 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'css/blog.css' %}">
+    <script type="text/javascript" defer="defer" src="{% static 'js/blog.js' %}"></script>
+
+    <title>{% if LANGUAGE_CODE == 'fr' %}{{ article.meta_title_fr }}{% else %}{{ article.meta_title_en }}{% endif %}</title>
+    <meta name="description" content="{% if LANGUAGE_CODE == 'fr' %}{{ article.meta_description_fr }}{% else %}{{ article.meta_description_en }}{% endif %}">
+
+    <meta property="og:title" content="{% if LANGUAGE_CODE == 'fr' %}{{ article.meta_title_fr }}{% else %}{{ article.meta_title_en }}{% endif %}" />
+    <meta property="og:description" content="{% if LANGUAGE_CODE == 'fr' %}{{ article.meta_description_fr }}{% else %}{{ article.meta_description_en }}{% endif %}" />
+    <meta property="og:url" content="{{ request.build_absolute_uri }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://{{ request.META.HTTP_HOST }}{{ request.path }}" />
+    <meta property="og:image" content="http://{{ request.META.HTTP_HOST }}{% static 'images/opengraph.png' %}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+{% endblock %}
+
+{% block header %}
+    {% include 'partials/navbar.html' with class="scrolled spacer" %}
+{% endblock %}
+
+{% block content %}
+  {% get_current_language as LANGUAGE_CODE %}
+<div class="column-center">
+  <div class="article-background column-center">
+    <div class="content-center overlay-green">
+      <div class="container-80 column-direction center">
+        {% if LANGUAGE_CODE == 'fr' %}
+          <h1 id="header-article">{{ article.title_fr }}</h1>
+        {% else %}
+          <h1 id="header-article">{{ article.title_en }}</h1>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div class="container container-sml">
+    <div class="detail-container">
+      <div class="container-answer">
+        <div style="margin-right: 50px;">
+          <p class="p-date">
+            {% if LANGUAGE_CODE == 'fr' %}
+              Publié le {{ article.published_at|date:"d F Y" }}
+            {% else %}
+              Published on {{ article.published_at|date:"F d, Y" }}
+            {% endif %}
+          </p>
+
+          {% if LANGUAGE_CODE == 'fr' %}
+            <p class="p-content" id="p-answer">{{ article.answer_fr|safe }}</p>
+          {% else %}
+            <p class="p-content" id="p-answer">{{ article.answer_en|safe }}</p>
+          {% endif %}
+        </div>
+
+        {% if article.featured_image %}
+            <img src="{{ article.featured_image.url }}" alt="{{ article.featured_image_alt }}" class="article-photo">
+        {% else %}
+            <img src="{% static 'images/photo_associes.jpg' %}" alt="Photo par défaut du cabinet" class="article-photo">
+        {% endif %}
+      </div>
+
+      {% if LANGUAGE_CODE == 'fr' %}
+        <h3 class="subheader-line-bottom subheader-padding-top">En savoir plus</h3>
+      {% else %}
+        <h3 class="subheader-line-bottom subheader-padding-top">Learn more</h3>
+      {% endif %}
+
+      <div class="container-en-savoir-plus">
+        {% if LANGUAGE_CODE == 'fr' %}
+          {% if article.subheader_1_fr or article.paragraph_1_fr %}
+            <div class="text-block">
+              {% if article.subheader_1_fr %}
+                <h2 class="subheader-article">{{ article.subheader_1_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_1_fr %}
+                <p class="p-content">{{ article.paragraph_1_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_2_fr or article.paragraph_2_fr %}
+            <div class="text-block">
+              {% if article.subheader_2_fr %}
+                <h2 class="subheader-article">{{ article.subheader_2_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_2_fr %}
+                <p class="p-content">{{ article.paragraph_2_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_3_fr or article.paragraph_3_fr %}
+            <div class="text-block">
+              {% if article.subheader_3_fr %}
+                <h2 class="subheader-article">{{ article.subheader_3_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_3_fr %}
+                <p class="p-content">{{ article.paragraph_3_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_4_fr or article.paragraph_4_fr %}
+            <div class="text-block">
+              {% if article.subheader_4_fr %}
+                <h2 class="subheader-article">{{ article.subheader_4_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_4_fr %}
+                <p class="p-content">{{ article.paragraph_4_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_5_fr or article.paragraph_5_fr %}
+            <div class="text-block">
+              {% if article.subheader_5_fr %}
+                <h2 class="subheader-article">{{ article.subheader_5_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_5_fr %}
+                <p class="p-content">{{ article.paragraph_5_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_6_fr or article.paragraph_6_fr %}
+            <div class="text-block">
+              {% if article.subheader_6_fr %}
+                <h2 class="subheader-article">{{ article.subheader_6_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_6_fr %}
+                <p class="p-content">{{ article.paragraph_6_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_7_fr or article.paragraph_7_fr %}
+            <div class="text-block">
+              {% if article.subheader_7_fr %}
+                <h2 class="subheader-article">{{ article.subheader_7_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_7_fr %}
+                <p class="p-content">{{ article.paragraph_7_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+            {% if article.subheader_8_fr or article.paragraph_8_fr %}
+            <div class="text-block">
+              {% if article.subheader_8_fr %}
+                <h2 class="subheader-article">{{ article.subheader_8_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_8_fr %}
+                <p class="p-content">{{ article.paragraph_8_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+            {% if article.subheader_9_fr or article.paragraph_9_fr %}
+            <div class="text-block">
+              {% if article.subheader_9_fr %}
+                <h2 class="subheader-article">{{ article.subheader_9_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_9_fr %}
+                <p class="p-content">{{ article.paragraph_9_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+            {% if article.subheader_10_fr or article.paragraph_10_fr %}
+            <div class="text-block">
+              {% if article.subheader_10_fr %}
+                <h2 class="subheader-article">{{ article.subheader_10_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_10_fr %}
+                <p class="p-content">{{ article.paragraph_10_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+            {% if article.subheader_11_fr or article.paragraph_11_fr %}
+            <div class="text-block">
+              {% if article.subheader_11_fr %}
+                <h2 class="subheader-article">{{ article.subheader_11_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_11_fr %}
+                <p class="p-content">{{ article.paragraph_11_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+            {% if article.subheader_12_fr or article.paragraph_12_fr %}
+            <div class="text-block">
+              {% if article.subheader_12_fr %}
+                <h2 class="subheader-article">{{ article.subheader_12_fr }}</h2>
+              {% endif %}
+              {% if article.paragraph_12_fr %}
+                <p class="p-content">{{ article.paragraph_12_fr|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% else %}
+            {% if article.subheader_1_en or article.paragraph_1_en %}
+            <div class="text-block">
+              {% if article.subheader_1_en %}
+                <h2 class="subheader-article">{{ article.subheader_1_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_1_en %}
+                <p class="p-content">{{ article.paragraph_1_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_2_en or article.paragraph_2_en %}
+            <div class="text-block">
+              {% if article.subheader_2_en %}
+                <h2 class="subheader-article">{{ article.subheader_2_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_2_en %}
+                <p class="p-content">{{ article.paragraph_2_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_3_en or article.paragraph_3_en %}
+            <div class="text-block">
+              {% if article.subheader_3_en %}
+                <h2 class="subheader-article">{{ article.subheader_3_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_3_en %}
+                <p class="p-content">{{ article.paragraph_3_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_4_en or article.paragraph_4_en %}
+            <div class="text-block">
+              {% if article.subheader_4_en %}
+                <h2 class="subheader-article">{{ article.subheader_4_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_4_en %}
+                <p class="p-content">{{ article.paragraph_4_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_5_en or article.paragraph_5_en %}
+            <div class="text-block">
+              {% if article.subheader_5_en %}
+                <h2 class="subheader-article">{{ article.subheader_5_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_5_en %}
+                <p class="p-content">{{ article.paragraph_5_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_6_en or article.paragraph_6_en %}
+            <div class="text-block">
+              {% if article.subheader_6_en %}
+                <h2 class="subheader-article">{{ article.subheader_6_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_6_en %}
+                <p class="p-content">{{ article.paragraph_6_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_7_en or article.paragraph_7_en %}
+            <div class="text-block">
+              {% if article.subheader_7_en %}
+                <h2 class="subheader-article">{{ article.subheader_7_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_7_en %}
+                <p class="p-content">{{ article.paragraph_7_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_8_en or article.paragraph_8_en %}
+            <div class="text-block">
+              {% if article.subheader_8_en %}
+                <h2 class="subheader-article">{{ article.subheader_8_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_8_en %}
+                <p class="p-content">{{ article.paragraph_8_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+          {% if article.subheader_9_en or article.paragraph_9_en %}
+            <div class="text-block">
+              {% if article.subheader_9_en %}
+                <h2 class="subheader-article">{{ article.subheader_9_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_9_en %}
+                <p class="p-content">{{ article.paragraph_9_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+           {% if article.subheader_10_en or article.paragraph_10_en %}
+            <div class="text-block">
+              {% if article.subheader_10_en %}
+                <h2 class="subheader-article">{{ article.subheader_10_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_10_en %}
+                <p class="p-content">{{ article.paragraph_10_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+           {% if article.subheader_11_en or article.paragraph_11_en %}
+            <div class="text-block">
+              {% if article.subheader_11_en %}
+                <h2 class="subheader-article">{{ article.subheader_11_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_11_en %}
+                <p class="p-content">{{ article.paragraph_11_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+            {% if article.subheader_12_en or article.paragraph_12_en %}
+            <div class="text-block">
+              {% if article.subheader_12_en %}
+                <h2 class="subheader-article">{{ article.subheader_12_en }}</h2>
+              {% endif %}
+              {% if article.paragraph_12_en %}
+                <p class="p-content">{{ article.paragraph_12_en|safe }}</p>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  {% if LANGUAGE_CODE == 'fr' %}
+    <a href="/" class="button-dark button-margin">Retour à l'accueil</a>
+  {% else %}
+    <a href="/" class="button-dark button-margin">Back to home</a>
+  {% endif %}
+</div>
+{% endblock %}

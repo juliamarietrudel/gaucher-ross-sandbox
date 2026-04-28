@@ -1,0 +1,105 @@
+
+
+.list-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2em;
+  padding: 2em 0;
+  margin: 0 0.5em;
+}
+
+.category-menu {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+// .category-buttons {
+//   display: flex;
+//   flex-wrap: wrap;
+//   width: 100%;
+//   justify-content: space-between;
+// }
+
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* ← fixes the wrapping issue */
+  gap: 0.7em; /* adds spacing between buttons */
+}
+
+.category-buttons button {
+  font-size: 1em;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+  margin: 0.5em;
+}
+
+.category-buttons button.active {
+  color: $color-main;
+  // color: red;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.category-select {
+  display: none;
+  width: 100%;
+  max-width: 300px;
+  margin-top: 1em;
+  position: relative;
+
+  select {
+    width: 100%;
+    padding: 0.5em;
+    font-size: 1em;
+    position: relative;
+    z-index: 10;
+  }
+}
+
+.category-select select {
+  width: 100%;
+  padding: 0.5em;
+  font-size: 1em;
+}
+
+.text-center {
+  margin: 2rem 0;
+}
+
+/* Medium screens (≤1024px): 2 columns */
+@media (max-width: 1024px) {
+
+  .list-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+/* Mobile screens (≤640px): 1 column + dropdown menu */
+@media (max-width: 640px) {
+  .column-center {
+    .text-center {
+      margin: 1rem 0;
+    }
+  }
+  .list-container {
+    grid-template-columns: 1fr;
+  }
+
+  .category-buttons {
+    display: none;
+  }
+
+  .category-select {
+    display: block;
+  }
+
+  .h1-small {
+    font-size: 1.8em;
+  }
+}

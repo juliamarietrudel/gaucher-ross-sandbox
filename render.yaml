@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: gaucher-ross-sandbox
+    runtime: python
+    plan: free
+    buildCommand: bash build_render.sh
+    startCommand: gunicorn gaucher_ross_avocats.wsgi:application --chdir src
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: gaucher_ross_avocats.config.render

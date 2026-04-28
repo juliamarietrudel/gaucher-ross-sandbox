@@ -1,0 +1,120 @@
+// Team section
+
+#team, #equipe {
+    background-color: $color-main;
+
+    .team-carousel {
+        h3 {
+            position: absolute;
+            top: 1em;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: $color-text-light;
+
+            @media screen and (width <= $sm-screen) {
+                font-size: 2em;
+                top: 0;
+            }
+        }
+
+        .members {
+            width: fit-content;
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+
+        .member {
+            @media screen and (width <= $md-screen) {
+                height: 42em;
+                max-width: 100%;
+                overflow-y: hidden;
+
+                img {
+                    max-width: 100%;
+                    height: auto;
+                }
+            }
+        }
+
+        // Pagination
+        .splide__pagination {
+            display: flex;
+
+            .splide__pagination__page {
+                background: #CBCBCB;
+                transform: scale(1.4);
+                margin: 0.35em;
+
+                &.is-active {
+                    background: #6D7866;
+                }
+            }
+        }
+    }
+
+    #career, #carriere {
+        padding-bottom: 3rem;
+
+        h3 {
+            color: $color-text-light;
+            text-align: center;
+            max-width: 15em;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .links-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 0 25%;
+
+            @media screen and (width <= $xl-screen) {
+                margin: 0 10rem;
+            }
+
+            @media screen and (width <= $lg-screen) {
+                margin: 0 5rem;
+            }
+
+            @media screen and (width <= $md-screen) {
+                flex-wrap: wrap;
+                margin: 0 2rem;
+            }
+
+            @media screen and (width <= $sm-screen) {
+                margin: 0;
+            }
+
+            .button-container {
+                display: flex;
+                justify-content: center;
+                flex-basis: 50%;
+                padding: 0.5rem;
+
+                @media screen and (width <= $md-screen) {
+                    flex-basis: 100%;
+                    margin: 1rem 6rem;
+
+                    .button {
+                        width: 100%;
+
+                        .inner {
+                            justify-content: center;
+                        }
+                    }
+                }
+
+                @media screen and (width <= $xs-screen) {
+                    margin: 1rem 3rem;
+
+                    .button {
+                        font-size: 1.5rem;
+                        padding: 1rem 1.25rem;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{% load static i18n %}
+
+<section id="{% trans 'team' context "slug" %}" class="anchor">
+
+    <h2 class="hidden">{% trans 'Team members' %}</h2>
+
+    <div class="team-carousel splide" aria-label="{% trans 'Team members introduction carousel' %}">
+        <div class="splide__track">
+	    	<ul class="splide__list members">
+                {% for member in team_members %}
+	    		    <li class="splide__slide member">
+                        <a href="{% url 'team' slug=member.slug %}">
+                            <h3>{% if member.title %}{{ member.title }} {% endif %}{{ member.firstname }}<br>{{ member.lastname }}</h3>
+                            <img src="{{ member.carousel_image.url }}" alt="{% trans 'Photo of the team member' %} {{ member.firstname }} {{ member.lastname }}" width="480" height="960" loading="lazy" >
+                        </a>
+	    		    </li>
+                {% endfor %}
+	    	</ul>
+        </div>
+    </div>
+
+    <div id="{% trans 'career' context "slug" %}" class="anchor">
+        <h3 class="h2">{% trans 'You want to<br> join<br> our team?' %}</h3>
+        <div class="links-container">
+            <div class="button-container">
+                <a target="_blank" class="button" href="https://www.linkedin.com/company/gaucher-ross-avocats/">
+                    <span class="inner"><span class="icon">&gt </span>{% trans 'See available job offers' %}</span>
+                </a>
+            </div>
+            <div class="button-container">
+                <a class="button" href="mailto:info@gaucher-ross.com">
+                    <span class="inner"><span class="icon">&gt </span>{% trans 'Spontaneous Application' %}</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

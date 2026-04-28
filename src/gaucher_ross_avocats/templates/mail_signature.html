@@ -1,0 +1,75 @@
+{% load static i18n utils %}
+
+{% get_current_language as LANGUAGE_CODE %}
+
+{% comment %}In case font-face is magically supported by mail clients one day...{% endcomment %}
+<style>
+    @font-face {
+      font-family: 'Montserrat';
+      font-weight: 400 800;
+      src: url(/static/fonts/Montserrat-VariableFont_wght.ttf);
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Cinzel';
+      font-weight: 400 800;
+      src: url(/static/fonts/Cinzel-VariableFont_wght.ttf);
+      font-display: swap;
+    }
+</style>
+
+<table style="color: #00302d; font-weight: 500; font-family: Montserrat, Arial, sans-serif; padding: 0; margin: 0;">
+    <tr>
+        <td style="padding: 0.5rem;">
+            {% with 'images/mail_signature/logo_'|add:LANGUAGE_CODE|add:'.png' as logo_png %}
+            <img style="width: 12rem; height: auto;" src="{% if request.is_secure %}https{% else %}http{% endif %}://{{ request.META.HTTP_HOST }}{% static logo_png %}" alt="{% trans 'Gaucher Ross Lawyers logo' %}" width="160" height="46"/>
+            {% endwith %}
+        </td>
+        <td style="padding-left: 1.25rem; border-left: 0.1rem solid #6D7866">
+            <h1 style="font-family: Cinzel, Times New Roman, sans-serif; color: #00302d; font-size: 1.25rem; font-weight: 700; line-height: 1em; padding: 0; margin: 0;">
+                {{ member.firstname }} {{ member.lastname }}
+            </h1>
+            <h2 style="color: #00302d; font-size: 1rem; font-weight: 500; padding: 0; margin: 0; margin-bottom: 0.5rem;">
+                {% trans 'Lawyer' as default_profession %}
+                {{ member.profession | default:default_profession }}
+            </h2>
+            <p style="padding: 0; margin: 0; margin-top: 0.1em; line-height: 1em;">
+                <a style="color: #00302d; font-size: 0.8rem; font-weight: 500; text-decoration: none;"
+                   href="tel:{{ member.phone }}{% if member.phone_extension %},{{ member.phone_extension }}{% endif %}">
+                    {{ member.phone | format_phone }}{% if member.phone_extension %} ext {{ member.phone_extension }}{% endif %}
+                </a>
+            </p>
+            <p style="padding: 0; margin: 0; margin-top: 0.1em; line-height: 1em;">
+                <a style="color: #00302d; font-size: 0.8rem; font-weight: 500; text-decoration: none;" href="mailto:{{ member.email }}">
+                    {{ member.email }}
+                </a>
+            </p>
+            <p style="padding: 0; margin: 0; margin-top: 0.1em; line-height: 1em;">
+                <a style="color: #6d7866; font-size: 0.8rem; font-weight: 500; text-decoration: none;" href="{% if request.is_secure %}https{% else %}http{% endif %}://{{ request.META.HTTP_HOST }}">
+                    gaucher-ross.com
+                </a>
+            </p>
+            {% if member.linkedin or member.facebook %}
+                <p style="padding: 0; margin: 0; margin-top: 0.75rem;">
+                    {% if member.linkedin %}
+                    <a href="{{ member.linkedin }}" style="text-decoration: none;">
+                            <img style="width: 1rem; height: 1rem; margin-right: 0.25rem;"
+                                 src="{% if request.is_secure %}https{% else %}http{% endif %}://{{ request.META.HTTP_HOST }}{% static 'images/mail_signature/linkedin.png' %}"
+                                 alt="{% trans 'LinkedIn logo' %}" width="24" height="24"
+                            />
+                        </a>
+                    {% endif %}
+                    {% if member.facebook %}
+                        <a href="{{ member.facebook }}">
+                            <img style="width: 1rem; height: 1rem; margin-right: 0.25rem;"
+                                 src="{% if request.is_secure %}https{% else %}http{% endif %}://{{ request.META.HTTP_HOST }}{% static 'images/mail_signature/facebook.png' %}"
+                                 alt="{% trans 'Facebook logo' %}" width="24" height="24"
+                            />
+                        </a>
+                    {% endif %}
+                </p>
+            {% endif %}
+        </td>
+    </tr>
+</table>

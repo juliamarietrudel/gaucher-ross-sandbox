@@ -1,0 +1,74 @@
+{% load static i18n %}
+
+<section id="{% trans 'contact' context 'slug' %}" class="anchor">
+    <h2 class="hidden">{% trans 'Contact us' %}</h2>
+
+    <div class="contact-column">
+        <h3 class="title">
+            <span class="hidden">Gaucher Ross Avocats</span>
+            {% with 'svg/logo_horizontal_'|add:LANGUAGE_CODE|add:'.svg' as logo_svg %}
+                {% include logo_svg %}
+            {% endwith %}
+        </h3>
+
+        <div class="contact-details">
+            <h3 class="hidden">{% trans 'Contact informations' %}</h3>
+
+            <p>{% trans '1100, boul. Guillaume-Couture, office 200' %}<br>{% trans 'Lévis QC G6W 0R8' %}</p>
+            <p>{% trans '9855, rue Colbert' %}<br>{% trans 'Montréal QC H1J 1Z9' %}</p>
+            <p><a class="button-dark" href="tel:4185732929" aria-label="{% trans 'Contact us by phone' %}">{% trans '418-573-2929' %}</a></p>
+            <p><a class="button-dark" href="mailto:info@gaucher-ross.com" aria-label="{% trans 'Contact us by email' %}">info@gaucher-ross.com</a></p>
+            {% include 'partials/social_links.html' with dark="True" %}
+        </div>
+
+        <div id="contact-map"></div>
+    </div>
+
+    <div class="contact-column">
+        <h3 class="section-title h2">{% trans 'To <br class="mobile">request<br class="hide-on-mobile"> a<br class="mobile"> consultation' %}</h2>
+
+        <form id="contact-form" action="{% url 'contact' %}" method="POST" novalidate autocomplete="off">
+            {% csrf_token %}
+
+            <div class="form-line">
+                <label class="hidden" for="name">{% trans 'Name' %}</label>
+                <input type="text" id="name" name="name" aria-required="true" required="required" placeholder="{% trans 'Name' %}">
+                <span class="field-error"></span>
+            </div>
+
+            <div class="form-line">
+                <label class="hidden"for="email">{% trans 'Email' %}</label>
+                <input type="email" id="email" name="email" aria-required="true" required="required" placeholder="{% trans 'Email' %}" pattern="^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$">
+                <span class="field-error"></span>
+            </div>
+
+            <div class="form-line">
+                <label class="hidden"for="phone">{% trans 'Phone' %}</label>
+                <input type="text" id="phone" name="phone" aria-required="true" required="required" placeholder="{% trans 'Phone' %}">
+                <span class="field-error"></span>
+            </div>
+
+            <div class="form-line">
+                <label class="hidden"for="message">{% trans 'Your message' %}</label>
+                <textarea id="message" name="message" rows="18" cols="50" aria-required="true" required="required" minlength="5" placeholder="{% trans 'Your message' %}"></textarea>
+                <span class="field-error"></span>
+            </div>
+
+            {% comment %}HONEY POT BEGIN{% endcomment %}
+            <div>
+                <label class="hidden" id="terms-label" for="terms" class="" style="position: absolute; clip: rect(1px, 1px, 1px, 1px);">Terms</label>
+                <input id="terms" type="checkbox" name="terms" class="" style="position: absolute; clip: rect(1px, 1px, 1px, 1px);">
+            </div>
+            {% comment %}HONEY POT END{% endcomment %}
+
+            <div>
+                <button class="send-button"
+                    data-submit-message-sending="{% trans 'Sending...' %}"
+                    data-submit-message-sent="{% trans 'Message sent. Thank you.' %}"
+                    data-submit-message-form-error="{% trans 'Please correct the errors' %}"
+                    data-submit-message-error="{% trans 'An error occurred' %}"
+                    type="submit">&gt {% trans 'Send' %}</button>
+            </div>
+    	</form>
+    </div>
+</section>

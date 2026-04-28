@@ -1,0 +1,4 @@
+{% load utils %}User-agent: *
+{% settings_value 'ENV_NAME' as env_name %}{% if env_name == 'prod' %}Allow: /{% else %}Disallow: /{% endif %}
+{% if env_name == 'prod' %}Sitemap: https://{{ request.META.HTTP_HOST }}/sitemap.xml
+Disallow: /admin/{% endif %}

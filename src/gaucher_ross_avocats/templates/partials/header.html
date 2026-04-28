@@ -1,0 +1,17 @@
+{% load static i18n utils %}
+
+<div class="image-container">
+    <img src="{% static 'images/header_background.jpg' %}" alt="{% trans 'Background image representing a Themis' %}" width="1140" height="433">
+</div>
+
+{% include 'partials/navbar.html' %}
+
+<div class="overlay">
+    <div class="presentation-container">
+        <div class="presentation">
+            <h2>{% trans 'Legal Expertise at Your Service' %}</h2>
+            <p>{% trans 'Passionate about justice and committed to winning every battle with tenacity and precision, we leave nothing to chance. Each case is a mission, and our sole goal is to offer you concrete and lasting results.' %}</p>
+            <a class="button" href="#contact">&gt {% trans 'Talk to a lawyer' %}</a>
+        </div>
+    </div>
+</div>

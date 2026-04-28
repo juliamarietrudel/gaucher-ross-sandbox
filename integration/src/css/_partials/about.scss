@@ -1,0 +1,98 @@
+// About
+
+#about, #a-propos {
+    display: flex;
+    justify-content: center;
+    margin: 0 12rem;
+    padding: 5rem 0;
+    color: $color-text-dark;
+
+    @media screen and (width <= $xl-screen) {
+        margin: 0;
+    }
+    @media screen and (width <= $lg-screen) {
+        flex-wrap: wrap;
+    }
+    @media screen and (width <= $sm-screen) {
+        margin: 0 2rem;
+        padding: 2rem 0;
+    }
+
+    .about-column {
+        flex-basis: 50%;
+        @media screen and (width <= $lg-screen) {
+            flex-basis: 100%;
+            margin-bottom: 2rem;
+        }
+    }
+
+    .about-content-container {
+        padding: 0 5rem;
+        @media screen and (width <= $sm-screen) {
+            padding: 0;
+        }
+
+        h2 {
+            margin: 0;
+            margin-top: 0.5rem;
+            margin-bottom: 1em;
+
+            @media screen and (width <= $sm-screen) {
+                padding: 0;
+            }
+        }
+
+        p {
+            margin: 1em 0;
+            font-weight: 500;
+            padding-right: 10%;
+
+            @media screen and (width > $sm-screen) {
+		        font-size: 1.15rem;
+	            line-height: 1.35em;
+			}
+
+			@media screen and (width <= $sm-screen) {
+                padding-right: 0;
+            }
+        }
+
+        a {
+            margin-top: 5.5rem;
+
+            @media screen and (width <= $sm-screen) {
+                margin-top: 2rem;
+            }
+        }
+    }
+
+    .about-image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        img {
+            @media screen and (width <= $xl-screen) {
+                max-height: 40em;
+                max-width: 100%;
+                width: auto;
+            }
+            @media screen and (width <= $sm-screen) {
+                height: auto;
+            }
+        }
+
+        // The image is the same height as the content next to it
+        @media screen and (width > $xl-screen) {
+            flex-direction: column;
+
+            img {
+                flex-basis: 0;
+                flex-grow: 1;
+                object-fit: cover;
+                overflow-y: auto;
+            }
+        }
+    }
+
+}

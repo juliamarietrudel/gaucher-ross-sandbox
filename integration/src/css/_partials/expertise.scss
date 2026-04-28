@@ -1,0 +1,188 @@
+#areas-of-practice, #champs-de-pratique {
+  background-color: $color-main;
+  padding: 3rem 0 4rem 0;
+
+  @media screen and (width <= $md-screen) {
+    padding: 3rem 0 4.5rem 0;
+  }
+
+  h2 {
+    text-align: center;
+    margin: 0.5rem 0 1em 0;
+    padding: 0 0.25em;
+  }
+
+  .expertise-carousel {
+    margin: 0 17%;
+
+    @media screen and (width <= $lg-screen) {
+      margin: 0 5%;
+    }
+
+    @media screen and (width <= $sm-screen) {
+      margin: 0;
+    }
+
+    // Arrows
+    .splide__arrows {
+      display: flex;
+      justify-content: space-between;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -11em;
+      right: -11em;
+
+      @media screen and (width <= $md-screen) {
+        display: none;
+        left: 0;
+        right: 0;
+      }
+
+      @media screen and (width <= $lg-screen) {
+        left: -3em;
+        right: -3em;
+      }
+
+      .splide__arrow--prev,
+      .splide__arrow--next {
+        background: transparent;
+        color: $color-secondary;
+        border: none;
+        z-index: 5;
+        transition: opacity 0.1s ease-out;
+
+        &:hover:not(&:disabled) {
+          cursor: pointer;
+        }
+
+        &:disabled {
+          opacity: 0;
+        }
+      }
+    }
+
+    // Pagination
+    .splide__pagination {
+      bottom: -2em;
+
+      .splide__pagination__page {
+        background: #CBCBCB;
+        transform: scale(1.4);
+        margin: 0.35em;
+
+        &.is-active {
+          background: #6D7866;
+        }
+      }
+    }
+
+    // Cards
+    .card-inner {
+      width: 21.5rem;
+      height: 23.5rem;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: $color-secondary;
+      padding: 1em;
+
+      @media screen and (width > $sm-screen) {
+        transform: scale(0.85);
+      }
+    }
+
+    .flip-card {
+      background-color: transparent;
+      color: $color-main;
+      width: 17.5rem;
+      height: 19.5rem;
+      perspective: 1000px;
+      cursor: pointer;
+
+      h3 {
+        font-family: 'Montserrat';
+        font-weight: bold;
+        padding: 0 0.5rem;
+      }
+
+      .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.8s;
+        transform-style: preserve-3d;
+      }
+
+      &.flipped .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-card-front,
+      .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+      }
+
+      .flip-card-front {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: $color-secondary;
+
+        .flip-card-plus-sign {
+          display: none;
+
+          @media screen and (width <= $md-screen) {
+            display: block;
+
+            svg {
+              margin-top: 1.5rem;
+              width: 2.5em;
+              height: 2.5em;
+              background-color: $color-main;
+            }
+          }
+        }
+
+        h3 {
+          @extend .h4;
+          margin: 0 auto;
+        }
+      }
+
+      .flip-card-back {
+        background-color: white;
+        transform: rotateY(180deg);
+        text-align: left;
+        overflow: hidden;
+
+        h3 {
+          @extend .h6;
+          padding: 1rem 2rem 0.75rem 1.25rem;
+        }
+
+        p {
+          font-size: 1.25rem;
+          font-weight: 500;
+          padding: 0 1rem;
+          color: $color-text-dark;
+        }
+      }
+    }
+  }
+}
+
+.button-dark-small {
+    width: 80%;             // Adapt to container width
+    font-size: 1.2rem;     // Slightly smaller font size
+    padding: 0.4em 0.75em;  // Smaller padding
+    margin: 0 auto;         // Center within container
+    display: block;         // Ensure it takes up width
+    text-align: center;
+  }

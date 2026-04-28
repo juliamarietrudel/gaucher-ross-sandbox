@@ -1,0 +1,77 @@
+[all]
+# All bears can be found here: https://github.com/coala/coala-bears/tree/master/bears
+use_spaces = True
+ignore += venv/**, integration/node_modules/**, integration/build/**, integration/package.json, src/static/**
+
+[all.python]
+enabled = True
+bears = FilenameBear
+files = src/**.py
+language = python
+ignore += **migrations/**
+file_naming_convention = snake
+
+[all.python.unused_code]
+enabled = True
+bears = PyUnusedCodeBear
+remove_all_unused_imports = True
+remove_unused_variables = True
+
+[all.python.pep8]
+bears = PEP8Bear, PyImportSortBear, SpaceConsistencyBear
+default_actions = *: ApplyPatchAction
+pep_ignore = E731, F403, F405, E701
+max_line_length = 120
+default_import_section = THIRDPARTY
+known_third_party_imports = django
+known_first_party_imports = foosball
+isort_multi_line_output = 5
+force_single_line_imports = False
+treat_seperated_imports_independently = True
+
+[all.python.lint]
+enabled = True
+bears = PyLintBear
+pylint_disable = C0111, E0401, R0903, W0401, C0103, C0330, W0640,
+W0614, R0201, W0613, W0201, W0212, R0913, R0904, W0221, W0702, W0108, W1202,
+C0326, # Don't force space around keyword operators?
+R0912, R0914, R0915, R1702, R0901, R0902, R0911, # Don't warn too many branches, variables, ancestors, statements, nested blocks, attributes
+W0511, # Don't warn about TODOs
+E0611, # Can't check imports in the docker so don't try
+E1133, E1101, E1102, # PyLint can't seem to correctly guess types with decorators
+pylint_cli_options = --max-line-length=120 --max-module-lines=5000
+
+[all.css_scss]
+bears = FilenameBear, SASSLintBear
+file_naming_convention = snake
+files = **.(scss|css)
+
+[all.javascript]
+enabled = True
+bears = ESLintBear
+# https://github.com/coala/coala-bears/blob/master/bears/js/ESLintBear.py
+files = **.js
+language = javascript
+default_actions = *: ApplyPatchAction
+eslint_config = integration/.eslintrc.json
+
+# [all.translations]
+# language = po
+# bears = DennisBear
+# files = backend/**/*.po
+
+[all.json]
+enabled = True
+bears = JSONFormatBear
+files = **.json
+ignore += frontend/package-lock.json
+
+[all.md]
+enabled = True
+bears = MarkdownBear
+files = **.md
+
+# [all.yaml]
+# enabled = True
+# bears = YAMLLintBear
+# files = **.yml

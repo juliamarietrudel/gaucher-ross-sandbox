@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'css/social.css' %}">
+    <script type="text/javascript" defer="defer" src="{% static 'js/social.js' %}"></script>
+
+    <title>{% trans "Gaucher Ross - Law Firm" %}</title>
+
+    <meta property="og:title" content="{% trans 'Social links - Gaucher Ross - Law Firm' %}" />
+    <meta property="og:description" content="{% trans 'At Gaucher Ross, we are litigation experts. Born from the bold vision of seasoned lawyers, we push the boundaries of law with innovation and efficiency.' %}
+" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://{{ request.META.HTTP_HOST }}{{ request.path }}" />
+    <meta property="og:image" content="http://{{ request.META.HTTP_HOST }}{% static 'images/opengraph.png' %}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+{% endblock %}
+
+{% block header %}
+    <div class="image-container">
+        <img src="{% static 'images/header_background.jpg' %}" alt="{% trans 'Background image representing a Themis' %}" width="1140" height="433">
+    </div>
+
+    {% include 'partials/navbar.html' %}
+
+    <div class="overlay">
+        <div class="presentation-container">
+            <div class="presentation">
+                <h2>{% trans 'Legal Expertise at Your Service' %}! ⚖️</h2>
+                {% include 'partials/social_links.html' with dark="true" show_name="true" %}
+            </div>
+        </div>
+    </div>
+{% endblock %}
+
+{% block content %}
+
+{% endblock %}
+

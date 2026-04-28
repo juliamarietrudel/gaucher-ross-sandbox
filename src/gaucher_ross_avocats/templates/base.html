@@ -1,0 +1,134 @@
+{% load static i18n cookiebanner %}
+{% get_current_language as LANGUAGE_CODE %}
+
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="description" content="{% trans 'At Gaucher Ross, we are litigation experts. Born from the bold vision of seasoned lawyers, we push the boundaries of law with innovation and efficiency.' %}">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="google-site-verification" content="kfhzwlPQFmxoMuZmHStDG7LU9V0Uq6Di59Tsq4FUShs" />
+        <link rel="canonical" href="{{ canonical_url }}" />
+        {% for lang_code, href in hreflang_urls.items %}
+            <link rel="alternate" hreflang="{{ lang_code }}" href="{{ href }}" />
+        {% endfor %}
+
+        <link rel="shortcut icon" href="{% static 'images/favicon.ico' %}"/>
+        <link rel="apple-touch-icon-precomposed" sizes="57x57" href="{% static 'images/apple-touch-icon-57x57.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="114x114" href="{% static 'images/apple-touch-icon-114x114.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="72x72" href="{% static 'images/apple-touch-icon-72x72.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{% static 'images/apple-touch-icon-144x144.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="60x60" href="{% static 'images/apple-touch-icon-60x60.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="120x120" href="{% static 'images/apple-touch-icon-120x120.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="76x76" href="{% static 'images/apple-touch-icon-76x76.png' %}" />
+        <link rel="apple-touch-icon-precomposed" sizes="152x152" href="{% static 'images/apple-touch-icon-152x152.png' %}" />
+        <link rel="icon" type="image/png" href="{% static 'images/favicon-196x196.png' %}" sizes="196x196" />
+        <link rel="icon" type="image/png" href="{% static 'images/favicon-96x96.png' %}" sizes="96x96" />
+        <link rel="icon" type="image/png" href="{% static 'images/favicon-32x32.png' %}" sizes="32x32" />
+        <link rel="icon" type="image/png" href="{% static 'images/favicon-16x16.png' %}" sizes="16x16" />
+        <link rel="icon" type="image/png" href="{% static 'images/favicon-128.png' %}" sizes="128x128" />
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "@id": "https://gaucher-ross.com/#website",
+                "url": "https://gaucher-ross.com/",
+                "name": "Gaucher Ross",
+                "inLanguage": ["fr-CA","en-CA"],
+                "publisher": { "@id": "https://gaucher-ross.com/#organization" }
+              },
+              {
+                "@type": ["Organization","LegalService","ProfessionalService","LocalBusiness"],
+                "@id": "https://gaucher-ross.com/#organization",
+                "name": "Gaucher Ross Avocats",
+                "alternateName": "Gaucher Ross",
+                "url": "https://gaucher-ross.com/",
+                "email": "info@gaucher-ross.com",
+                "telephone": "+1-418-573-2929",
+                "sameAs": [
+                  "https://www.linkedin.com/company/gaucher-ross/"
+                ],
+                "address": [
+                  {
+                    "@type": "PostalAddress",
+                    "streetAddress": "1100, boul. Guillaume-Couture, bureau 200",
+                    "addressLocality": "Lévis",
+                    "addressRegion": "QC",
+                    "postalCode": "G6W 0R8",
+                    "addressCountry": "CA"
+                  },
+                  {
+                    "@type": "PostalAddress",
+                    "streetAddress": "9855, rue Colbert",
+                    "addressLocality": "Montréal",
+                    "addressRegion": "QC",
+                    "postalCode": "H1J 1Z9",
+                    "addressCountry": "CA"
+                  }
+                ],
+                "areaServed": [
+                  {"@type":"AdministrativeArea","name":"Québec"},
+                  {"@type":"Country","name":"Canada"}
+                ],
+                "contactPoint": [
+                  {
+                    "@type": "ContactPoint",
+                    "contactType": "général",
+                    "telephone": "+1-418-573-2929",
+                    "email": "info@gaucher-ross.com",
+                    "availableLanguage": ["fr","en"],
+                    "areaServed": "CA"
+                  },
+                  {
+                    "@type": "ContactPoint",
+                    "contactType": "Montréal",
+                    "telephone": "+1-514-601-9418",
+                    "availableLanguage": ["fr","en"],
+                    "areaServed": "CA"
+                  }
+                ],
+                "makesOffer": {
+                  "@type": "OfferCatalog",
+                  "name": "Champs de pratique",
+                  "itemListElement": [
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Litiges et résolutions de conflits", "serviceType": "Litige civil" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit disciplinaire", "serviceType": "Droit disciplinaire" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit administratif", "serviceType": "Droit administratif" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit de la famille", "serviceType": "Droit de la famille" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit immobilier", "serviceType": "Droit immobilier" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit du travail", "serviceType": "Droit du travail" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit corporatif", "serviceType": "Droit corporatif" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Droit de l’immigration", "serviceType": "Immigration" } }
+                  ]
+                }
+              }
+            ]
+          }
+        </script>
+
+        {% block head %}{% endblock %}
+    </head>
+    <body>
+        <header id="header" >
+            {% block header %}{% endblock %}
+        </header>
+
+        <main id="content">
+            {% block content %}{% endblock %}
+        </main>
+
+        <button type="button" class="return-page-top" title="{% trans 'Return to page top' %}" aria-label="{%trans 'Return to page top icon' %}">
+            {% include 'svg/chevron-up.svg' %}
+        </button>
+
+        {% include 'partials/cookiebanner.html' %}
+
+        <footer>
+            {% block footer%}{% endblock %}
+            {% include 'partials/footer.html' %}
+        </footer>
+    </body>
+</html>

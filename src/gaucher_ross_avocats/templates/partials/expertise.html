@@ -1,0 +1,72 @@
+{% load static i18n utils %}
+
+<section id="{% trans 'areas-of-practice' context "slug" %}" class="anchor">
+  <h2>{% trans 'Areas of Practice' %}</h2>
+
+  <div class="expertise-carousel splide" aria-label="{% trans 'Areas of practice carousel' %}">
+    <div class="splide__arrows ">
+      <button class="splide__arrow--prev">
+        <span>{% include "svg/arrow-right.svg" %}</span>
+      </button>
+      <button class="splide__arrow--next">
+        <span>{% include "svg/arrow-right.svg" %}</span>
+      </button>
+    </div>
+
+    <div class="splide__track">
+      <ul class="splide__list cards">
+        {% for expertise in expertises %}
+        <li class="splide__slide card" aria-roledescription="{% trans 'Flipping card' %}">
+          <div class="card-inner" data-link="{{ expertise.link_url }}">
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-card-front" style="display: flex; flex-direction: column;">
+                  <div>
+                    <h3>{{ expertise.title|upper }}</h3>
+                    <span class="flip-card-plus-sign">{% include 'svg/plus.svg' %}</span>
+                  </div>
+                </div>
+                <div class="flip-card-back">
+                  <h3>{{ expertise.title|upper }}</h3>
+                  <p>{{ expertise.description }}</p>
+                  <span class="button-dark button-margin button-dark-small" style="margin: 15px;">
+                    {% trans "Learn more" %}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>{% block extra_js %}
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    let currentlyFlippedCard = null;
+
+    document.querySelectorAll('.flip-card').forEach(function (card) {
+      const parent = card.closest('.card-inner');
+      const link = parent.dataset.link;
+
+      card.addEventListener('click', function (e) {
+        // If this card is already flipped, redirect
+        if (card.classList.contains('flipped')) {
+          window.location.href = link;
+          return;
+        }
+
+        // If another card is flipped, unflip it
+        if (currentlyFlippedCard && currentlyFlippedCard !== card) {
+          currentlyFlippedCard.classList.remove('flipped');
+        }
+
+        // Flip this card
+        card.classList.add('flipped');
+        currentlyFlippedCard = card;
+      });
+    });
+  });
+</script>
+{% endblock %}

@@ -1,0 +1,11 @@
+// Styles for the 500 page
+@import 'main';
+
+@import '_partials/navbar';
+@import '_partials/footer';
+
+.server-error {
+    color: $color-text-dark;
+    text-align: center;
+    padding: 3rem 2rem;
+}

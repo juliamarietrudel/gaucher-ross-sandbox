@@ -1,0 +1,15 @@
+{% load i18n %}
+
+<p class="social-links">
+    {% for social_link in social_links %}
+        <a target="_blank" href="{{ social_link.link_url }}" aria-label="{% trans 'Visit our ' %}{{ social_link.name }}{% trans ' page' %}">
+
+            <img src="{% if dark %}{{ social_link.logo_dark.url }}{% else %}{{ social_link.logo.url }}{% endif %}"
+                alt="{{ social_link.name }} logo" width="40" height="40" loading="lazy" >
+            {% if show_name %}
+                {{ social_link.name }}
+            {% endif %}
+        </a>
+    {% endfor %}
+</p>
+

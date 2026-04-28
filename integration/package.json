@@ -1,0 +1,26 @@
+{
+    "name": "GaucherRossAvocats",
+    "version": "1.0.0",
+    "description": "Gaucher Ross Avocats Website",
+    "author": "",
+    "license": "All Rights Reserved",
+    "dependencies": {
+        "@splidejs/splide": "^4.1.4",
+        "@splidejs/splide-extension-auto-scroll": "^0.5.3",
+        "axios": "1.5.1",
+        "esbuild": "^0.23.1",
+        "eslint": "^8.21.0",
+        "leaflet": "^1.9.4",
+        "leaflet-gesture-handling": "^1.2.2",
+        "sass": "^1.77.8"
+    },
+    "scripts": {
+        "update_build_commands": "./update_build_commands.py",
+        "build_css": "sass --style compressed --no-source-map src/css/index.scss:build/css/index.css src/css/team.scss:build/css/team.css src/css/blog.scss:build/css/blog.css src/css/social.scss:build/css/social.css src/css/contact.scss:build/css/contact.css src/css/privacy_policy.scss:build/css/privacy_policy.css src/css/404.scss:build/css/404.css src/css/500.scss:build/css/500.css",
+        "build_css:local": "sass --style expanded --embed-sources src/css/index.scss:build/css/index.css src/css/team.scss:build/css/team.css src/css/blog.scss:build/css/blog.css src/css/social.scss:build/css/social.css src/css/contact.scss:build/css/contact.css src/css/privacy_policy.scss:build/css/privacy_policy.css src/css/404.scss:build/css/404.css src/css/500.scss:build/css/500.css",
+        "build_css:watch": "sass --watch --style expanded --embed-sources src/css/index.scss:build/css/index.css src/css/team.scss:build/css/team.css src/css/blog.scss:build/css/blog.css src/css/social.scss:build/css/social.css src/css/contact.scss:build/css/contact.css src/css/privacy_policy.scss:build/css/privacy_policy.css src/css/404.scss:build/css/404.css src/css/500.scss:build/css/500.css",
+        "build_js": "esbuild --bundle --minify --outdir=build/js src/js/main.js src/js/index.js src/js/team.js src/js/blog.js src/js/social.js src/js/contact.js",
+        "build_js:local": "esbuild --bundle --sourcemap=inline --outdir=build/js src/js/main.js src/js/index.js src/js/team.js src/js/blog.js src/js/social.js src/js/contact.js",
+        "build_js:watch": "esbuild --watch --bundle --sourcemap=inline --outdir=build/js src/js/main.js src/js/index.js src/js/team.js src/js/blog.js src/js/social.js src/js/contact.js"
+    }
+}

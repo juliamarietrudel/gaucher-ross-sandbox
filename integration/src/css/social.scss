@@ -1,0 +1,56 @@
+// Styles for the index page
+@import 'main';
+
+@import '_partials/header';
+@import '_partials/footer';
+
+header {
+    .overlay {
+        .presentation-container {
+            text-align: center;
+
+            .presentation {
+                margin: auto;
+                width: 30rem;
+
+                h2 {
+                    font-size: 2.5rem;
+                    width: auto;
+                }
+
+                h3 {
+                    color: $color-text-light;
+                }
+
+                .social-links {
+                    margin: 3rem auto;
+
+                    a {
+                        @extend .button-dark;
+
+                        display: flex;
+                        align-items: center;
+                        // justify-content: center;
+                        margin: 2rem 0;
+                        padding: 1rem 0;
+                        font-size: 1.75rem;
+                        background-color: #eaf9e1;
+                        color: $color-text-dark;
+
+                        &:hover {
+                            background-color: $color-text-light;
+                            color: $color-text-dark;
+                        }
+                    }
+
+                    img {
+                        width: 4rem;
+                        height: 4rem;
+                        margin-right: 1rem;
+                        margin-left: 6rem;
+                    }
+                }
+            }
+        }
+    }
+}

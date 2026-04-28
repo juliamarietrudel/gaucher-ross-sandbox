@@ -1,0 +1,13 @@
+// Styles for the index page
+@import '../../node_modules/@splidejs/splide/src/css/themes/default/index';
+@import '../../node_modules/leaflet/dist/leaflet';
+@import '../../node_modules/leaflet-gesture-handling/dist/leaflet-gesture-handling';
+
+@import 'main';
+
+@import '_partials/navbar';
+@import '_partials/footer';
+
+@import '_partials/card';
+@import '_partials/index';
+@import '_partials/detail';

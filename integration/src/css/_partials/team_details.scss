@@ -1,0 +1,163 @@
+// Team details
+
+#team-details, #equipe-details {
+    color: $color-text-dark;
+
+    .team-details-carousel {
+        .member {
+            display: flex;
+
+            @media screen and (width <= $md-screen) {
+                flex-wrap: wrap;
+            }
+
+            .image-container {
+                flex-basis: 47%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                flex-direction: column;
+
+                @media screen and (width <= $md-screen) {
+                    flex-basis: 100%;
+                    align-items: top;
+                }
+
+                // The image is the same height as the content next to it
+                @media screen and (width > $xl-screen) {
+                    flex-direction: column;
+
+                    img {
+                        flex-basis: 0;
+                        flex-grow: 1;
+                        overflow-y: auto;
+                    }
+                }
+
+                img {
+                    object-fit: cover;
+
+                    @media screen and (width <= $xl-screen) {
+                        max-height: 40em;
+                        width: 100%;
+                    }
+                    @media screen and (width <= $sm-screen) {
+                        height: auto;
+                    }
+                }
+            }
+
+            .details-container {
+                flex-basis: 53%;
+                padding: 0 16rem 3rem 9rem;
+
+                @media screen and (width <= $xl-screen) {
+                     padding: 0 6rem 3rem 6rem;
+                     flex-basis: 60%;
+                }
+                @media screen and (width <= $md-screen) {
+                    flex-basis: 100%;
+                    padding: 0 3rem 5rem 3rem;
+                }
+
+                .title {
+                    font-size: 4.25rem;
+                    margin: 2.25rem 0;
+
+                    .member-title {
+                        display: block;
+                        font-size: 3rem;
+                    }
+                }
+
+                .separator {
+                    background-color: $color-main;
+                    display: block;
+                    width: 6rem;
+                    height: 0.5rem;
+                }
+
+                .presentation {
+                    margin: 3rem 0;
+                    font-weight: 500;
+
+                    h1, h2, h3, h4, h5, h6 {
+                        font-family: 'Montserrat';
+                        color: $color-text-dark;
+                        font-weight: inherit;
+                    }
+
+                    @media screen and (width > $sm-screen) {
+                        a, p {
+                            font-size: 1.15rem;
+                            line-height: 1.35em;
+                        }
+                    }
+                }
+            }
+        }
+
+        // Arrows
+        .splide__arrows {
+            display: flex;
+            justify-content: space-between;
+            position: absolute;
+            bottom: 0rem;
+            left: 9rem;
+            right: 9rem;
+
+            @media screen and (width <= $xl-screen) {
+                left: 2rem;
+                right: 2rem;
+            }
+            @media screen and (width <= $md-screen) {
+                display: none;
+            }
+
+            .splide__arrow--prev, .splide__arrow--next {
+                background: transparent;
+                color: $color-secondary;
+                border: none;
+                z-index: 5;
+                transition: opacity 0.1s ease-out;
+
+                &:hover:not(&:disabled) {
+                    cursor: pointer;
+                }
+
+                &:disabled {
+                    opacity: 0;
+                }
+
+                svg {
+                    width: 1.5rem;
+                }
+            }
+        }
+
+        // Pagination
+        .splide__pagination {
+            bottom: 1rem;
+
+            .splide__pagination__page {
+                background: #CBCBCB;
+                transform: scale(1.4);
+                margin: 0.35em;
+
+                &.is-active {
+                    background: #6D7866;
+                }
+            }
+        }
+
+        // Fit to slide height
+        .splide__list {
+            align-items: flex-start !important;
+        }
+
+        .splide__slide:not(.is-active) {
+            height: 0 !important;
+        }
+    }
+}

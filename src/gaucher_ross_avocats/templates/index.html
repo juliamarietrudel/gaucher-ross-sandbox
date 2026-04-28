@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block head %}
+    <script src="{% url 'javascript-catalog' %}" defer="defer"></script>
+
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    <script type="text/javascript" defer="defer" src="{% static 'js/index.js' %}"></script>
+
+    <title>{% trans "Gaucher Ross - Law Firm" %}</title>
+
+    <meta property="og:title" content="{% trans 'Gaucher Ross - Law Firm' %}" />
+    <meta property="og:description" content="{% trans 'At Gaucher Ross, we are litigation experts. Born from the bold vision of seasoned lawyers, we push the boundaries of law with innovation and efficiency.' %}
+" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://{{ request.META.HTTP_HOST }}{{ request.path }}" />
+    <meta property="og:image" content="http://{{ request.META.HTTP_HOST }}{% static 'images/opengraph.png' %}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+{% endblock %}
+
+{% block header %}
+    {% include 'partials/header.html' %}
+{% endblock %}
+
+{% block content %}
+    {% include 'partials/about.html' %}
+    {% if expertises %}
+        {% include 'partials/expertise.html' %}
+    {% endif %}
+    {% if team_members %}
+        {% include 'partials/team.html' %}
+    {% endif %}
+    {% include 'partials/contact.html' %}
+{% endblock %}

@@ -1,0 +1,1299 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-13 12:15-0400\n"
+"PO-Revision-Date: 2025-10-13 12:17-0400\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:6
+msgid "Litigation and conflict resolution"
+msgstr "Litiges et résolutions de conflits"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:7
+msgid "Disciplinary law"
+msgstr "Droit Disciplinaire"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:8
+msgid "Administrative law"
+msgstr "Droit Administratif"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:9
+msgid "Family law"
+msgstr "Droit de la famille"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:10
+msgid "Real estate law"
+msgstr "Droit immobilier"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:11
+msgid "Labour law"
+msgstr "Droit du Travail"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:12
+msgid "Corporate law"
+msgstr "Droit corporatif"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:13
+msgid "Immigration law"
+msgstr "Droit de l'immigration"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:14
+msgid "Succession law"
+msgstr "Droit successoral"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:15
+msgid "Estate Litigation"
+msgstr "Litige successoral"
+
+#: src/gaucher_ross_avocats/apps/blog/models.py:16
+msgid "Other"
+msgstr "Autre"
+
+#: src/gaucher_ross_avocats/apps/contents/admin.py:8
+msgid "Force send by email"
+msgstr "Forcer l'envoi par courriel"
+
+#: src/gaucher_ross_avocats/apps/contents/admin.py:39
+msgid "Contact infos"
+msgstr "Informations de contact"
+
+#: src/gaucher_ross_avocats/apps/contents/admin.py:45
+msgid "Others"
+msgstr "Autres"
+
+#: src/gaucher_ross_avocats/apps/contents/admin.py:51
+msgid "Email signature"
+msgstr "Signature de courriel"
+
+#: src/gaucher_ross_avocats/apps/contents/admin.py:66
+#: src/gaucher_ross_avocats/apps/contents/models.py:85
+msgid "Email signature code"
+msgstr "Code de la signature de courriel"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:8
+msgid "About"
+msgstr "À propos"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:8
+#: src/gaucher_ross_avocats/templates/partials/about.html:3
+msgctxt "slug"
+msgid "about"
+msgstr "a-propos"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:9
+#: src/gaucher_ross_avocats/templates/partials/expertise.html:4
+msgid "Areas of Practice"
+msgstr "Champs de pratique"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:9
+#: src/gaucher_ross_avocats/templates/partials/expertise.html:3
+msgctxt "slug"
+msgid "areas-of-practice"
+msgstr "champs-de-pratique"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:10
+msgid "Team"
+msgstr "Équipe"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:10
+#: src/gaucher_ross_avocats/templates/partials/team.html:3
+msgctxt "slug"
+msgid "team"
+msgstr "equipe"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:11
+msgid "Career"
+msgstr "Carrière"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:11
+#: src/gaucher_ross_avocats/templates/partials/team.html:22
+msgctxt "slug"
+msgid "career"
+msgstr "carriere"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:12
+msgid "Blog"
+msgstr ""
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:12
+msgctxt "slug"
+msgid "blog"
+msgstr ""
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:13
+msgid "Contact"
+msgstr "Contact"
+
+#: src/gaucher_ross_avocats/apps/contents/constants.py:13
+#: src/gaucher_ross_avocats/templates/partials/about.html:10
+#: src/gaucher_ross_avocats/templates/partials/contact.html:3
+msgctxt "slug"
+msgid "contact"
+msgstr "contact"
+
+#: src/gaucher_ross_avocats/apps/contents/forms.py:14
+msgid "Auto-generates in the form `title-firstname-lastname` if left empty"
+msgstr "Généré automatiquement sous la forme `titre-prénom-nom` si laissé vide"
+
+#: src/gaucher_ross_avocats/apps/contents/forms.py:30
+#: src/gaucher_ross_avocats/apps/contents/forms.py:51
+msgid "The provided phone number is not valid. Example : 418-123-1234, ext 123"
+msgstr ""
+"Le numéro de téléphone indiqué n’est pas valide. Exemple : 418-123-1234, ext "
+"123"
+
+#: src/gaucher_ross_avocats/apps/contents/forms.py:46
+msgid "The provided email address is not valid."
+msgstr "L’adresse courriel indiquée n’est pas valide."
+
+#: src/gaucher_ross_avocats/apps/contents/forms.py:59
+msgid "This field is required if you do not provide your phone number."
+msgstr "Ce champ est obligatoire si vous ne renseignez pas votre téléphone."
+
+#: src/gaucher_ross_avocats/apps/contents/forms.py:60
+msgid "This field is required if you do not provide your email address."
+msgstr "Ce champ est obligatoire si vous ne renseignez pas votre courriel."
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:25
+msgid "Image size must not exceed {}mb."
+msgstr "La taille de l'image ne doit pas dépasser {}mb."
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:27
+msgid "Image must have an aspect ratio of {}."
+msgstr "Le rapport hauteur/largeur de l'image doit être de {}."
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:47
+msgid "Creation"
+msgstr "Création"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:48
+msgid "Modification"
+msgstr "Modification"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:55
+#: src/gaucher_ross_avocats/apps/contents/models.py:158
+#: src/gaucher_ross_avocats/apps/contents/models.py:174
+msgid "Active"
+msgstr "Actif"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:56
+#: src/gaucher_ross_avocats/apps/contents/models.py:161
+msgid "Title"
+msgstr "Titre"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:57
+msgid "Profession"
+msgstr "Profession"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:58
+msgid "First name"
+msgstr "Prénom"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:59
+msgid "Last name"
+msgstr "Nom"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:60
+#: src/gaucher_ross_avocats/apps/contents/models.py:118
+msgid "Email address"
+msgstr "Adresse courriel"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:61
+#: src/gaucher_ross_avocats/apps/contents/models.py:119
+#: src/gaucher_ross_avocats/templates/partials/contact.html:46
+#: src/gaucher_ross_avocats/templates/partials/contact.html:47
+msgid "Phone"
+msgstr "Téléphone"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:62
+msgid "Extension"
+msgstr "Extension"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:63
+msgid "LinkedIn page"
+msgstr "Page LinkedIn"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:64
+msgid "Facebook page"
+msgstr "Page Facebook"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:65
+msgid "Presentation (french)"
+msgstr "Présentation (français)"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:66
+msgid "Presentation (english)"
+msgstr "Présentation (anglais)"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:67
+#: src/gaucher_ross_avocats/apps/contents/models.py:159
+#: src/gaucher_ross_avocats/apps/contents/models.py:175
+msgid "Display order"
+msgstr "Ordre d'affichage"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:69
+msgid "Carousel image"
+msgstr "Image du carrousel"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:70
+msgid "Presentation image"
+msgstr "Image de présentation"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:72
+msgid "Slug"
+msgstr "Slug"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:79
+msgid "Email signature preview"
+msgstr "Aperçu de la signature de courriel"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:93
+#: src/gaucher_ross_avocats/apps/contents/models.py:101
+msgid "Thumbnail"
+msgstr "Aperçu"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:112
+msgid "Team member"
+msgstr "Membre de l'équipe"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:113
+#: src/gaucher_ross_avocats/templates/partials/team.html:5
+msgid "Team members"
+msgstr "Membres de l'équipe"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:117
+#: src/gaucher_ross_avocats/apps/contents/models.py:176
+#: src/gaucher_ross_avocats/templates/partials/contact.html:34
+#: src/gaucher_ross_avocats/templates/partials/contact.html:35
+msgid "Name"
+msgstr "Nom"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:120
+msgid "Message"
+msgstr "Message"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:122
+msgid "Reception date"
+msgstr "Date de réception"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:123
+msgid "Not spam"
+msgstr "Pas du spam"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:136
+msgid "[info] New message from Gaucher-Ross Website"
+msgstr "[info] Nouveau message du site web de Gaucher-Ross"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:137
+msgid ""
+"Hi, a new message has been sent from Gaucher-Ross Website.\n"
+"\n"
+"{}"
+msgstr ""
+"Bonjour, un nouveau message a été envoyé via le site Web de Gaucher-Ross.\n"
+"\n"
+"{}"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:153
+msgid "Contact form entry"
+msgstr "Entrée du formulaire de contact"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:154
+msgid " Contact form entries"
+msgstr " Entrées du formulaire de contact"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:160
+msgid "Language"
+msgstr "Langue"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:162
+msgid "Description"
+msgstr "Description"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:169
+msgid "Area of practice"
+msgstr "Champs de pratique"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:170
+msgid "Areas of practice"
+msgstr "Champs de pratique"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:177
+msgid "Logo light"
+msgstr "Logo clair"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:178
+msgid "Logo dark"
+msgstr "Logo foncé"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:179
+msgid "Link to social page"
+msgstr "Page de lien vers les média sociaux"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:185
+msgid "Social media link"
+msgstr "Pages de lien vers les médias sociaux"
+
+#: src/gaucher_ross_avocats/apps/contents/models.py:186
+msgid "Social media links"
+msgstr "Liens vers les médias sociaux"
+
+#: src/gaucher_ross_avocats/config/base.py:164
+msgid "English"
+msgstr "Anglais"
+
+#: src/gaucher_ross_avocats/config/base.py:165
+msgid "French"
+msgstr "Français"
+
+#: src/gaucher_ross_avocats/config/base.py:211
+msgid "Cookies settings"
+msgstr "Paramètres des témoins"
+
+#: src/gaucher_ross_avocats/config/base.py:212
+msgid ""
+"We are using cookies on this website. A few are essential, others are not."
+msgstr ""
+"Nous utilisons des témoins sur ce site Web. Certains sont essentiels, "
+"d’autres ne le sont pas."
+
+#: src/gaucher_ross_avocats/config/base.py:216
+msgid "Essential"
+msgstr "Requis"
+
+#: src/gaucher_ross_avocats/config/base.py:217
+msgid "Essential cookies allowing the site to work properly."
+msgstr "Témoins requis permettant au site de fonctionner correctement."
+
+#: src/gaucher_ross_avocats/config/base.py:221
+msgid "Cookie that saves your cookie preferences."
+msgstr "Témoin qui enregistre vos préférences des témoins."
+
+#: src/gaucher_ross_avocats/config/base.py:225
+msgid "This cookie prevents Cross-Site-Request-Forgery (CSRF) attacks."
+msgstr "Ce témoin prévient les attaques \"Cross-Site-Request-Forgery\" (CSRF)."
+
+#: src/gaucher_ross_avocats/templates/404.html:14
+msgid "404 error - page not found"
+msgstr "Erreur 404 - page introuvable"
+
+#: src/gaucher_ross_avocats/templates/404.html:15
+msgid "Sorry, this page does not exist"
+msgstr "Désolé, cette page n'existe pas"
+
+#: src/gaucher_ross_avocats/templates/404.html:17
+msgid "Clic here to return to home page"
+msgstr "Veuillez cliquer ici pour retourner à la page d'accueil"
+
+#: src/gaucher_ross_avocats/templates/500.html:14
+msgid "500 - server error"
+msgstr "500 - erreur du serveur"
+
+#: src/gaucher_ross_avocats/templates/500.html:15
+msgid "Sorry, the server had an error. Please try again later."
+msgstr "Désolé, une erreur est survenue. Veuillez réessayer plus tard."
+
+#: src/gaucher_ross_avocats/templates/base.html:9
+#: src/gaucher_ross_avocats/templates/index.html:13
+#: src/gaucher_ross_avocats/templates/partials/about.html:7
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:12
+#: src/gaucher_ross_avocats/templates/social.html:11
+msgid ""
+"At Gaucher Ross, we are litigation experts. Born from the bold vision of "
+"seasoned lawyers, we push the boundaries of law with innovation and "
+"efficiency."
+msgstr ""
+"Chez Gaucher Ross, nous sommes des experts du litige. Nés de la vision "
+"audacieuse d’avocats chevronnés, nous repoussons les limites du droit avec "
+"innovation et efficacité."
+
+#: src/gaucher_ross_avocats/templates/base.html:119
+msgid "Return to page top"
+msgstr "Retourner en haut de la page"
+
+#: src/gaucher_ross_avocats/templates/base.html:119
+msgid "Return to page top icon"
+msgstr "Icône de retour en haut de la page"
+
+#: src/gaucher_ross_avocats/templates/blog/index.html:8
+#, fuzzy
+#| msgid "Our team - Gaucher Ross - Law Firm"
+msgid "Our blog articles - Gaucher Ross"
+msgstr "Notre équipe - Gaucher Ross - Law Firm"
+
+#: src/gaucher_ross_avocats/templates/index.html:10
+#: src/gaucher_ross_avocats/templates/index.html:12
+#: src/gaucher_ross_avocats/templates/social.html:8
+msgid "Gaucher Ross - Law Firm"
+msgstr "Gaucher Ross - Cabinet d'avocats"
+
+#: src/gaucher_ross_avocats/templates/mail_signature.html:27
+msgid "Gaucher Ross Lawyers logo"
+msgstr "Gaucher Ross Avocats logo"
+
+#: src/gaucher_ross_avocats/templates/mail_signature.html:35
+msgid "Lawyer"
+msgstr "Avocat"
+
+#: src/gaucher_ross_avocats/templates/mail_signature.html:60
+msgid "LinkedIn logo"
+msgstr "Logo de LinkedIn"
+
+#: src/gaucher_ross_avocats/templates/mail_signature.html:68
+msgid "Facebook logo"
+msgstr "Logo de Facebook"
+
+#: src/gaucher_ross_avocats/templates/partials/about.html:5
+msgid "Our History<br> and Our Values"
+msgstr "Notre histoire<br> et nos valeurs"
+
+#: src/gaucher_ross_avocats/templates/partials/about.html:8
+msgid ""
+"Our mission: to protect your interests with unwavering passion and "
+"unwavering rigour. Each case is unique, and our tailor-made strategies "
+"guarantee you unstoppable representation whether in negotiation or in court."
+msgstr ""
+"Notre mission : protéger vos intérêts avec une passion sans faille et une "
+"rigueur inébranlable. Chaque affaire est unique, et nos stratégies sur "
+"mesure vous garantissent une représentation imparable, que ce soit en "
+"négociation ou devant les tribunaux."
+
+#: src/gaucher_ross_avocats/templates/partials/about.html:9
+#: src/gaucher_ross_avocats/templates/team.html:11
+msgid ""
+"Gaucher Ross is the combination of experience and determination to make your "
+"rights triumph."
+msgstr ""
+"Gaucher Ross, c’est l’alliance de l’expérience et de la détermination pour "
+"faire triompher vos droits."
+
+#: src/gaucher_ross_avocats/templates/partials/about.html:10
+#: src/gaucher_ross_avocats/templates/partials/header.html:14
+msgid "Talk to a lawyer"
+msgstr "Parlez à un avocat"
+
+#: src/gaucher_ross_avocats/templates/partials/about.html:14
+msgid "Partners photo"
+msgstr "Photo des partenaires"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:4
+#: src/gaucher_ross_avocats/templates/partials/footer.html:17
+msgid "Contact us"
+msgstr "Contactez-nous"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:15
+msgid "Contact informations"
+msgstr "Informations de contact"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:17
+#: src/gaucher_ross_avocats/templates/partials/footer.html:20
+msgid "1100, boul. Guillaume-Couture, office 200"
+msgstr "1100, boul. Guillaume-Couture, bureau 200"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:17
+#: src/gaucher_ross_avocats/templates/partials/footer.html:20
+msgid "Lévis QC G6W 0R8"
+msgstr "Lévis QC G6W 0R8"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:18
+#: src/gaucher_ross_avocats/templates/partials/footer.html:21
+msgid "9855, rue Colbert"
+msgstr "9855, rue Colbert"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:18
+#: src/gaucher_ross_avocats/templates/partials/footer.html:21
+msgid "Montréal QC H1J 1Z9"
+msgstr "Montréal QC H1J 1Z9"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:19
+#: src/gaucher_ross_avocats/templates/partials/footer.html:22
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:63
+msgid "Contact us by phone"
+msgstr "Contactez-nous par téléphone"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:19
+#: src/gaucher_ross_avocats/templates/partials/footer.html:22
+msgid "418-573-2929"
+msgstr "418 573-2929"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:20
+#: src/gaucher_ross_avocats/templates/partials/footer.html:23
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:64
+msgid "Contact us by email"
+msgstr "Contactez-nous par courriel"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:28
+msgid ""
+"To <br class=\"mobile\">request<br class=\"hide-on-mobile\"> a<br "
+"class=\"mobile\"> consultation"
+msgstr ""
+"Pour <br class=\"mobile\">demander<br class=\"hide-on-mobile\"> une<br "
+"class=\"mobile\"> consultation"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:40
+#: src/gaucher_ross_avocats/templates/partials/contact.html:41
+msgid "Email"
+msgstr "Courriel"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:52
+#: src/gaucher_ross_avocats/templates/partials/contact.html:53
+msgid "Your message"
+msgstr "Votre message"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:68
+msgid "Sending..."
+msgstr "Envoi en cours..."
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:69
+msgid "Message sent. Thank you."
+msgstr "Message envoyé. Merci."
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:70
+msgid "Please correct the errors"
+msgstr "Veuillez corriger les erreurs"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:71
+msgid "An error occurred"
+msgstr "Une erreur est survenue"
+
+#: src/gaucher_ross_avocats/templates/partials/contact.html:72
+msgid "Send"
+msgstr "Envoyer"
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:18
+msgid "Please refer to our "
+msgstr "Veuillez consulter notre "
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:19
+#: src/gaucher_ross_avocats/templates/partials/footer.html:26
+msgid "Go to our privacy policy"
+msgstr "Aller à notre politique de confidentialité"
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:20
+msgid "privacy policy"
+msgstr "politique de confidentialité"
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:22
+msgid ""
+" to know how we collect, use, and protect your personal information when you "
+"visit our website."
+msgstr ""
+" pour savoir comment nous collectons, utilisons et protégeons vos "
+"renseignements personnels lorsque vous visitez notre site Web."
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:37
+msgid "Show cookie details"
+msgstr "Montrer les détails des témoins"
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:56
+msgid "Accept all"
+msgstr "Accepter tous"
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:58
+msgid "Essential only"
+msgstr "Requis seulement"
+
+#: src/gaucher_ross_avocats/templates/partials/cookiebanner.html:60
+msgid "Save selection"
+msgstr "Enregistrer la sélection"
+
+#: src/gaucher_ross_avocats/templates/partials/expertise.html:6
+msgid "Areas of practice carousel"
+msgstr "Carrousel des champs de pratique"
+
+#: src/gaucher_ross_avocats/templates/partials/expertise.html:19
+msgid "Flipping card"
+msgstr "Carte qui se retourne"
+
+# msgid "Blog"
+# msgstr "Blogue"
+#: src/gaucher_ross_avocats/templates/partials/expertise.html:33
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:18
+msgid "We are here<br> to help"
+msgstr "Nous sommes ici<br> pour vous aider"
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:27
+msgid "Privacy Policy"
+msgstr "Politique de confidentialité"
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:30
+msgid "Cookie settings"
+msgstr "Paramètres des témoins"
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:38
+#, python-format
+msgid "Gaucher Ross Avocats © %(current_year)s - All rights reserved"
+msgstr "Gaucher Ross Avocats © %(current_year)s - Tous droits réservés"
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:42
+msgid "Designed by "
+msgstr "Design par "
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:43
+msgid "Visit Laura's Behance page"
+msgstr "Visiter la page Behance de Laura"
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:44
+msgid " and developped by "
+msgstr " et développé par "
+
+#: src/gaucher_ross_avocats/templates/partials/footer.html:45
+msgid "Visit Maxime's Website"
+msgstr "Visiter le site Web de Maxime"
+
+#: src/gaucher_ross_avocats/templates/partials/header.html:4
+#: src/gaucher_ross_avocats/templates/social.html:23
+msgid "Background image representing a Themis"
+msgstr "Image d'arrière plan représentant une Thémis"
+
+#: src/gaucher_ross_avocats/templates/partials/header.html:12
+#: src/gaucher_ross_avocats/templates/social.html:31
+msgid "Legal Expertise at Your Service"
+msgstr "L’expertise juridique à votre service"
+
+#: src/gaucher_ross_avocats/templates/partials/header.html:13
+msgid ""
+"Passionate about justice and committed to winning every battle with tenacity "
+"and precision, we leave nothing to chance. Each case is a mission, and our "
+"sole goal is to offer you concrete and lasting results."
+msgstr ""
+"Passionnés par la justice et engagés à remporter chaque bataille avec "
+"ténacité et précision, nous ne laissons rien au hasard. Chaque dossier est "
+"une mission, et notre seul objectif est d’offrir à nos clients des résultats "
+"concrets et durables."
+
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:8
+msgid "Return to home page"
+msgstr "Retourner à la page d'accueil"
+
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:9
+msgid "Gaucher Ross - Cabinet d'avocats"
+msgstr "Gaucher Ross - Law firm"
+
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:11
+msgid "Logo"
+msgstr "Logo"
+
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:19
+msgid "Open the mobile menu"
+msgstr "Ouvrir le menu mobile"
+
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:29
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:34
+#, python-format
+msgid "Go to %(label)s section"
+msgstr "Aller à la section %(label)s"
+
+#: src/gaucher_ross_avocats/templates/partials/navbar.html:51
+#, python-format
+msgid "Change language to %(lang)s"
+msgstr "Changer la langue pour %(lang)s"
+
+#: src/gaucher_ross_avocats/templates/partials/social_links.html:5
+msgid "Visit our "
+msgstr "Visiter notre "
+
+#: src/gaucher_ross_avocats/templates/partials/social_links.html:5
+msgid " page"
+msgstr " page"
+
+#: src/gaucher_ross_avocats/templates/partials/team.html:7
+msgid "Team members introduction carousel"
+msgstr "Carrousel de présentation des membres de l'équipe"
+
+#: src/gaucher_ross_avocats/templates/partials/team.html:14
+#: src/gaucher_ross_avocats/templates/partials/team_details.html:25
+msgid "Photo of the team member"
+msgstr "Photo du membre de l'équipe"
+
+#: src/gaucher_ross_avocats/templates/partials/team.html:23
+msgid "You want to<br> join<br> our team?"
+msgstr "Vous souhaitez<br> intégrer<br> notre équipe ?"
+
+#: src/gaucher_ross_avocats/templates/partials/team.html:27
+msgid "See available job offers"
+msgstr "Voir les offres disponibles"
+
+#: src/gaucher_ross_avocats/templates/partials/team.html:32
+msgid "Spontaneous Application"
+msgstr "Candidature spontanée"
+
+#: src/gaucher_ross_avocats/templates/partials/team_details.html:5
+msgctxt "slug"
+msgid "team-details"
+msgstr "equipe-details"
+
+#: src/gaucher_ross_avocats/templates/partials/team_details.html:7
+msgid "Team members details carousel"
+msgstr "Carrousel des détails des membres de l'équipe"
+
+#: src/gaucher_ross_avocats/templates/partials/team_details.html:20
+msgid "Our team"
+msgstr "Notre équipe"
+
+#: src/gaucher_ross_avocats/templates/partials/team_details.html:44
+msgid "Get in touch"
+msgstr "Prendre contact"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:8
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:11
+msgid "Privacy Policy - Gaucher Ross - Law Firm"
+msgstr "Politique de confidentialité - Gaucher Ross - Cabinet d'avocats"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:9
+msgid "Gaucher Ross privacy policy"
+msgstr "Politique de confidentialité de Gaucher Ross"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:26
+msgctxt "slug"
+msgid "privacy-policy"
+msgstr "politique-confidentialite"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:27
+msgid "Privacy policy"
+msgstr "Politique de confidentialité"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:29
+msgid "Last updated : July 16, 2025"
+msgstr "Dernière mise à jour : 16 juillet 2025"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:31
+msgid ""
+"Gaucher & Ross Avocats (hereinafter referred to as “we” or “the firm”) "
+"places great importance on protecting your personal information. This policy "
+"is intended to inform you about how we collect, use, disclose, retain, and "
+"protect your personal information, in accordance with the Act respecting the "
+"protection of personal information in the private sector (Law 25)."
+msgstr ""
+"Le cabinet Gaucher & Ross Avocats (ci-après « nous » ou « le cabinet ») "
+"accorde une grande importance à la protection de vos renseignements "
+"personnels. La présente politique vise à vous informer de la manière dont "
+"nous collectons, utilisons, communiquons, conservons et protégeons vos "
+"renseignements personnels, conformément à la Loi sur la protection des "
+"renseignements personnels dans le secteur privé (Loi 25)."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:35
+msgid "Personal Information Protection Officer (PIPO)"
+msgstr "Responsable de la protection des renseignements personnels (RPRP)"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:36
+msgid "The firm has appointed a Personal Information Protection Officer:"
+msgstr ""
+"Le cabinet a désigné un responsable de la protection des renseignements "
+"personnels :"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:38
+msgid "Name: "
+msgstr "Nom: "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:39
+msgid "Title: "
+msgstr "Fonction: "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:39
+msgid "Personal Information Protection Officer"
+msgstr "Responsable de la protection des renseignements personnels"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:40
+msgid "Email: "
+msgstr "Courriel: "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:42
+msgid ""
+"You may contact this person for any questions or requests regarding your "
+"personal information."
+msgstr ""
+"Vous pouvez communiquer avec cette personne pour toute question ou demande "
+"relative à vos renseignements personnels."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:45
+msgid "Information Collected"
+msgstr "Renseignements collectés"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:46
+msgid ""
+"We collect only the personal information necessary for specific and "
+"legitimate purposes, including:"
+msgstr ""
+"Nous collectons uniquement les renseignements personnels nécessaires à des "
+"fins déterminées et légitimes, notamment :"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:48
+msgid "First and last name, email address, phone number, etc."
+msgstr "Nom et prénom, adresse courriel, téléphone, etc."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:49
+msgid "Information sent via contact, registration, or order forms"
+msgstr ""
+"Informations envoyées via les formulaires de contact, d’inscription ou de "
+"commande"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:51
+msgid "Automatically collected information:"
+msgstr "Informations collectées automatiquement:"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:53
+msgid "IP address, browser type, pages visited, etc."
+msgstr "Adresse IP, type de navigateur, pages consultées, etc."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:57
+msgid "Use of Information"
+msgstr "Utilisation des informations"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:58
+msgid "The information is collected for the following purposes:"
+msgstr "Les renseignements sont collectés aux fins suivantes :"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:60
+msgid "Responding to your contact requests or requests for legal services"
+msgstr "Répondre à vos demandes de contact ou de services juridiques"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:61
+msgid "Providing and improving our services"
+msgstr "Fournir et améliorer nos services"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:62
+msgid "Sending you communications, with your consent"
+msgstr "Vous envoyer des communications, avec votre consentement"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:63
+msgid ""
+"Enhancing your browsing experience on our site and ensuring its security"
+msgstr ""
+"Améliorer l’expérience de navigation sur notre site et assurer sa sécurité"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:67
+msgid "Information Sharing"
+msgstr "Partage des informations"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:68
+msgid ""
+"We do not sell or rent your personal information. However, we may share it "
+"with:"
+msgstr ""
+"Nous ne vendons ni ne louons vos informations personnelles. Cependant, nous "
+"pouvons les partager avec :"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:70
+msgid "Trusted partners: "
+msgstr "Partenaires de confiance: "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:70
+msgid "Service providers for hosting, data analysis, or marketing"
+msgstr ""
+"Fournisseurs de services pour l'hébergement, l'analyse des données ou le "
+"marketing"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:71
+msgid "Legal authorities: "
+msgstr "Autorités légales: "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:71
+msgid "If required by law or to protect our rights"
+msgstr "Si requis par la loi ou pour protéger nos droits"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:75
+msgid "Consent"
+msgstr "Consentement"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:76
+msgid ""
+"Your consent is required before collecting any personal information, except "
+"in cases provided for by law. We obtain this consent through:"
+msgstr ""
+"Votre consentement est requis avant la collecte de tout renseignement "
+"personnel, sauf dans les cas prévus par la loi. Nous obtenons ce "
+"consentement au moyen:"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:78
+msgid "An explicit form"
+msgstr "D’un formulaire explicite"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:79
+msgid "A cookie consent banner"
+msgstr "D’un bandeau de consentement aux témoins"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:81
+msgid "You may withdraw your consent at any time."
+msgstr "Vous pouvez retirer votre consentement à tout moment."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:84
+msgid "Cookies"
+msgstr "Témoins"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:85
+msgid "We use cookies to:"
+msgstr "Nous utilisons des témoins (cookies) pour:"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:87
+msgid "Measure site traffic"
+msgstr "Mesurer la fréquentation du site"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:88
+msgid "Personalize your browsing experience"
+msgstr "Personnaliser votre expérience de navigation"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:89
+msgid "Improve site security"
+msgstr "Améliorer la sécurité du site"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:91
+msgid "Consent required: "
+msgstr "Consentement requis: "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:91
+msgid ""
+"On your first visit, you may accept, refuse, or customize cookie usage via "
+"the consent banner. Only necessary cookies are enabled by default. You can "
+"manage your cookie preferences through your browser settings."
+msgstr ""
+"À votre première visite, vous pouvez accepter, refuser ou personnaliser "
+"l’usage des témoins via le bandeau de consentement. Seuls les témoins "
+"nécessaires sont activés par défaut. Vous pouvez gérer vos préférences de "
+"cookies via les paramètres de votre navigateur."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:94
+msgid "Data Hosting"
+msgstr "Hébergement des données"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:95
+msgid ""
+"The personal information collected is hosted on servers located in Quebec. "
+"If any data is hosted outside Quebec, appropriate protective measures are in "
+"place."
+msgstr ""
+"Les renseignements personnels collectés sont hébergés sur des serveurs "
+"situés au Québec. Si des données sont hébergées à l’extérieur du Québec, des "
+"mesures de protection appropriées sont en place."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:98
+msgid "Retention and Destruction of Information"
+msgstr "Conservation et destruction des renseignements"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:99
+msgid ""
+"We retain your personal information only for as long as necessary to fulfill "
+"the purposes for which it was collected, unless a longer retention period is "
+"required or permitted by law. Once this period has ended, the information is "
+"securely destroyed."
+msgstr ""
+"Nous conservons vos renseignements personnels seulement pendant la durée "
+"nécessaire aux fins pour lesquelles ils ont été collectés, à moins qu’une "
+"durée de conservation plus longue ne soit exigée ou permise par la loi. Une "
+"fois cette période écoulée, les renseignements sont détruits de manière "
+"sécurisée."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:102
+msgid "Access, Correction, and Withdrawal"
+msgstr "Accès, rectification et retrait"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:103
+msgid "You have the right to:"
+msgstr "Vous avez le droit:"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:105
+msgid "Access your personal information"
+msgstr "D’accéder à vos renseignements personnels"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:106
+msgid "Request its correction"
+msgstr "De demander leur rectification"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:107
+msgid "Restrict or object to the processing of your data"
+msgstr "Limiter ou vous opposer au traitement de vos données"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:108
+msgid "Withdraw your consent at any time"
+msgstr "De retirer votre consentement à tout moment"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:110
+msgid "To exercise these rights, please contact our officer at "
+msgstr ""
+"Pour exercer ces droits, veuillez communiquer avec notre responsable à "
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:113
+msgid "Information Security"
+msgstr "Sécurité des renseignements"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:114
+msgid ""
+"We have implemented technical and organizational security measures to "
+"protect your personal information against unauthorized access, loss, or "
+"disclosure. However, no data transmission over the Internet is entirely "
+"secure."
+msgstr ""
+"Nous avons mis en place des mesures techniques et organisationnelles de "
+"sécurité pour protéger vos renseignements personnels contre l'accès non "
+"autorisé, la perte ou la divulgation. Cependant, aucune transmission de "
+"données sur Internet n’est totalement sécurisée."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:116
+msgid "Privacy Incidents"
+msgstr "Incidents de confidentialité"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:117
+msgid ""
+"In the event of an incident involving your personal information, we will "
+"document the incident, take necessary corrective measures, and notify you if "
+"there is a serious risk of harm."
+msgstr ""
+"En cas d’incident impliquant vos renseignements personnels, nous documentons "
+"l’événement, prenons les mesures nécessaires pour le corriger, et vous "
+"informerons si le risque de préjudice est sérieux."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:120
+msgid "Links to Third-Party Websites"
+msgstr "Lien vers des sites tiers"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:121
+msgid ""
+"Our site may contain links to third-party websites. We are not responsible "
+"for their privacy practices and recommend that you read their privacy "
+"policies."
+msgstr ""
+"Notre site peut contenir des liens vers des sites tiers. Nous ne sommes pas "
+"responsables de leurs pratiques en matière de confidentialité. Nous vous "
+"recommandons de lire leurs politiques de confidentialité."
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:124
+msgid "Changes to This Policy"
+msgstr "Modification de cette politique"
+
+#: src/gaucher_ross_avocats/templates/privacy_policy.html:125
+msgid ""
+"We reserve the right to modify this privacy policy at any time. Any changes "
+"will be posted on this page, along with an updated date."
+msgstr ""
+"Nous nous réservons le droit de modifier cette politique de confidentialité "
+"à tout moment. Toute modification sera publiée sur cette page, avec une date "
+"de mise à jour."
+
+#: src/gaucher_ross_avocats/templates/social.html:10
+msgid "Social links - Gaucher Ross - Law Firm"
+msgstr "Liens vers les médias sociaux - Gaucher Ross - Cabinet d'avocats"
+
+#: src/gaucher_ross_avocats/templates/team.html:8
+#: src/gaucher_ross_avocats/templates/team.html:10
+msgid "Our team - Gaucher Ross - Law Firm"
+msgstr "Notre équipe - Gaucher Ross - Law Firm"
+
+#: src/gaucher_ross_avocats/urls.py:47
+msgid "team/"
+msgstr "equipe/"
+
+#: src/gaucher_ross_avocats/urls.py:48
+msgid "team/<slug:slug>"
+msgstr "equipe/<slug:slug>"
+
+#: src/gaucher_ross_avocats/urls.py:49
+msgid "blog/"
+msgstr ""
+
+#: src/gaucher_ross_avocats/urls.py:51
+msgid "privacy-policy/"
+msgstr "politique-confidentialite"
+
+#~ msgid "85 Rue Belvédère N, office 200"
+#~ msgstr "85 Rue Belvédère N, bureau 200"
+
+#~ msgid "Sherbrooke QC J1H 4A7"
+#~ msgstr "Sherbrooke QC J1H 4A7"
+
+#~ msgid ""
+#~ "Gaucher-Ross.com (“we,” “our,” or “us”) is committed to protecting your "
+#~ "privacy. This privacy policy explains how we collect, use, and protect "
+#~ "your personal information when you visit our website. By using our "
+#~ "website, you agree to the practices described in this policy."
+#~ msgstr ""
+#~ "Gaucher-Ross.com (« nous », « notre » ou « nos ») s'engage à protéger "
+#~ "votre vie privée. Cette politique de confidentialité décrit comment nous "
+#~ "collectons, utilisons et protégeons vos informations personnelles lorsque "
+#~ "vous visitez notre site web. En utilisant notre site, vous acceptez les "
+#~ "pratiques décrites dans cette politique."
+
+#~ msgid "We collect different types of information, including:"
+#~ msgstr "Nous collectons différents types d'informations, notamment :"
+
+#~ msgid "Information you provide directly:"
+#~ msgstr "Informations que vous nous fournissez directement :"
+
+#~ msgid "We use your personal information to:"
+#~ msgstr "Nous utilisons vos informations personnelles pour :"
+
+#~ msgid "Ensure the security of our website."
+#~ msgstr "Assurer la sécurité de notre site."
+
+#~ msgid "3. Sharing Your Information"
+#~ msgstr "3. Partage des informations"
+
+#~ msgid "4. Cookies and Similar Technologies"
+#~ msgstr "4. Cookies et technologies similaires"
+
+#~ msgid "Enhance the security of the website"
+#~ msgstr "Améliorer la sécurité du site"
+
+#~ msgid ""
+#~ "You can manage your cookie preferences through your browser settings."
+#~ msgstr ""
+#~ "Vous pouvez gérer vos préférences de cookies via les paramètres de votre "
+#~ "navigateur."
+
+#~ msgid "5. Data Security"
+#~ msgstr "5. Sécurité des données"
+
+#~ msgid "6. Your Rights"
+#~ msgstr "6. Vos droits"
+
+#~ msgid "Under applicable laws (such as the GDPR), you have certain rights:"
+#~ msgstr ""
+#~ "En vertu des lois applicables (comme le RGPD), vous disposez de certains "
+#~ "droits :"
+
+#~ msgid "Rectify or delete your data."
+#~ msgstr "Rectifier ou supprimer vos données."
+
+#~ msgid "9. Contact Us"
+#~ msgstr "9. Contact"
+
+#~ msgid ""
+#~ "If you have any questions about this privacy policy, please contact us "
+#~ "at : "
+#~ msgstr ""
+#~ "Pour toute question concernant cette politique de confidentialité, "
+#~ "veuillez nous contacter à : "
+
+#~ msgid "Toggle to flip the card"
+#~ msgstr "Basculer pour retourner la carte"
+
+#~ msgid "Toggle to flip the card back"
+#~ msgstr "Basculer pour retourner la carte à sa position d'origine"
+
+#~ msgid ""
+#~ "Management of complex conflicts, before all instances. Insurance, civil "
+#~ "liability, defamation, personal injury."
+#~ msgstr ""
+#~ "Gestion des conflits complexes, devant toutes les instances. Assurances, "
+#~ "responsabilité civile, diffamation, préjudices corporels."
+
+#~ msgid ""
+#~ "Accustomed to ethical obligations, we represent our professional clients "
+#~ "before disciplinary boards."
+#~ msgstr ""
+#~ "Habitués des obligations déontologiques, nous représentons nos clients "
+#~ "professionnels devant les conseils de discipline."
+
+#~ msgid ""
+#~ "CNESST, SAAQ, TAL, TAQ – We are your allies in administrative procedures "
+#~ "and mazes."
+#~ msgstr ""
+#~ "CNESST, SAAQ, TAL, TAQ – Nous sommes vos alliés dans les démarches et "
+#~ "dédales administratifs."
+
+#~ msgid ""
+#~ "Divorce, separation, child custody – we provide personalized support with "
+#~ "both a human and strategic support."
+#~ msgstr ""
+#~ "Divorce, séparation, garde d’enfants – nous vous offrons une prise en "
+#~ "charge ainsi qu’un accompagnement humain et stratégique."
+
+#~ msgid ""
+#~ "From construction disputes to neighbor conflicts, hidden defects, co-"
+#~ "ownership, and joint ownership, we protect your rights with a sharp "
+#~ "mastery in the issues involved."
+#~ msgstr ""
+#~ "Des conflits d’ouvrages aux différends de voisinage, vices cachés, "
+#~ "indivision, copropriété, nous protégeons vos droits avec une maîtrise "
+#~ "pointue des enjeux en cause."
+
+#~ msgid ""
+#~ "Dismissal, disability, or non-compete clauses, we defend your interests "
+#~ "with tenacity to optain results that meet your expectations."
+#~ msgstr ""
+#~ "Congédiement, invalidité ou clause de non-concurrence, nous défendons vos "
+#~ "intérêts avec ténacité pour des résultats à la hauteur de vos attentes."
+
+#~ msgid "Incoming"
+#~ msgstr "À venir"
+
+#~ msgid "Last Update Date:"
+#~ msgstr "Date de dernière mise à jour:"
+
+#~ msgid ""
+#~ "Information Collection Lorem ipsum dolor sit amet, consectetur adipiscing "
+#~ "elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+#~ msgstr ""
+#~ "Collecte d'Informations Lorem ipsum dolor sit amet, consectetur "
+#~ "adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore "
+#~ "magna aliqua."
+
+#~ msgid ""
+#~ "Use of Information Ut enim ad minim veniam, quis nostrud exercitation "
+#~ "ullamco laboris nisi ut aliquip ex ea commodo consequat."
+#~ msgstr ""
+#~ "Utilisation des Informations Ut enim ad minim veniam, quis nostrud "
+#~ "exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+
+#~ msgid ""
+#~ "Data Protection Duis aute irure dolor in reprehenderit in voluptate velit "
+#~ "esse cillum dolore eu fugiat nulla pariatur."
+#~ msgstr ""
+#~ "Protection des Données Duis aute irure dolor in reprehenderit in "
+#~ "voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+
+#~ msgid ""
+#~ "Your Rights Excepteur sint occaecat cupidatat non proident, sunt in culpa "
+#~ "qui officia deserunt mollit anim id est laborum."
+#~ msgstr ""
+#~ "Vos Droits Excepteur sint occaecat cupidatat non proident, sunt in culpa "
+#~ "qui officia deserunt mollit anim id est laborum."
+
+#~ msgid ""
+#~ "Changes to This Policy We may update this policy from time to time. "
+#~ "Please review it periodically."
+#~ msgstr ""
+#~ "Modifications de cette Politique Nous pouvons mettre à jour cette "
+#~ "politique de temps à autre. Veuillez la consulter périodiquement."
+
+#~ msgid "To request<br> a consultation"
+#~ msgstr "Pour demander<br> une consultation"
+
+#~ msgid "Prendre contact"
+#~ msgstr "Get in touch"
+
+#~ msgid ""
+#~ "Divorce, separation, child custody – we offer you human and strategic "
+#~ "support as well as assistance to help you get through these crucial "
+#~ "moments with serenity."
+#~ msgstr ""
+#~ "Divorce, séparation, garde d’enfants – nous vous offrons une prise en "
+#~ "charge ainsi qu’accompagnement humain et stratégique pour traverser ces "
+#~ "moments cruciaux avec sérénité."
+
+#~ msgid "Construction Law"
+#~ msgstr "Droit de la construction"
+
+#~ msgid "> Talk to a lawyer"
+#~ msgstr "Parler à un avocat"
+
+#~ msgid "Subject"
+#~ msgstr "Sujet"
+
+#~ msgid "Expertise"
+#~ msgstr "Champs de pratique"

@@ -1,0 +1,328 @@
+// Navbar
+
+header:has(#logo-nav-container.spacer) {
+    height: 108px;  // Navbar height
+    @media screen and (width <= $sm-screen) {
+        height: 81px;
+    }
+}
+
+#logo-nav-container {
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7rem;
+
+    position: fixed;
+    top: 0;
+    // bottom: 0;
+    right: 0;
+    left: 0;
+    z-index: 10;
+
+    transition: background-color 0.2s ease-out,
+                padding 0.2s ease-out;
+
+    @media screen and (width <= $xl-screen) {
+        padding: 0;
+    }
+
+    @media screen and (width <= $mobile-menu-breakpoint) {
+        padding: 0 7rem;
+    }
+
+    @media screen and (width <= $sm-screen) {
+        padding: 0;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    &.static {
+        position: static;
+    }
+
+    // Change styles when we scroll down
+    &.scrolled {
+        background-color: $color-main;
+        padding-top: 0;
+
+        .logo-container svg {
+            height: 6.75rem;
+            transform: translate(0, -10%);
+        }
+
+        @media screen and (width <= $sm-screen) {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-evenly;
+
+            .logo-container {
+                order: 0;
+            }
+
+            nav {
+                align-self: center;
+            }
+
+            &:has(nav .hamburger-toggle:checked) {
+                flex-direction: column;
+                .logo-container {
+                    order: 1;
+
+                    svg {
+                        height: 8.5rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .logo-container {
+        z-index: 15;
+        order: 0;
+        transform: translate(0, 10%);
+
+        // Change order of the logo and button on small screen
+        @media screen and (width <= $sm-screen) {
+            order: 1;
+        }
+
+        svg {
+            height: 8rem;
+            width: auto;
+            display: block;
+            position: relative;
+            transition: height 0.2s ease-out;
+
+            @media screen and (width <= $sm-screen) {
+                margin: 0 auto;
+            }
+        }
+    }
+
+    nav {
+        padding-left: 10rem;
+        font-weight: bold;
+        font-size: 1.2rem;
+        text-wrap: nowrap;
+        order: 1;
+        align-self: center;
+        width: 100%;
+
+        @media screen and (width <= $xl-screen) {
+            padding-left: 0;
+        }
+
+        // Change order of the logo and button on small screen
+        @media screen and (width <= $sm-screen) {
+            order: 0;
+            align-self: end;
+        }
+
+        // On hamburger toggle, the menu is showed
+        @media screen and (width <= $mobile-menu-breakpoint) {
+            .hamburger-toggle:checked ~ .nav-items {
+                opacity: 1;
+                visibility: visible;
+                min-height: 24rem;
+                overflow-y: scroll;
+            }
+        }
+
+        @media screen and (width > $mobile-menu-breakpoint) {
+            .hamburger-icon {
+                display: none;
+            }
+        }
+
+        .nav-items {
+            display: flex;
+            justify-content: space-around;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            list-style: none;
+            transition: opacity 0.2s ease-out,
+                        visibility 0.2s ease-out;
+
+
+            // Mobile menu
+            @media screen and (width <= $mobile-menu-breakpoint) {
+                flex-wrap: wrap;
+                opacity: 0;
+                visibility: hidden;
+                position: fixed;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+
+                flex-direction: column;
+                align-items: center;
+                padding-top: 12em;
+                padding-bottom: 1em;
+                background-color: $color-main;
+                font-size: 16px
+            }
+        }
+
+        .nav-item {
+            order: 1;
+            padding: 0 0.5rem;
+            margin: 0.25em 0;
+            font-size: 1.35rem;
+
+            @media screen and (width > $sm-screen) {
+                font-size: 1rem;
+            }
+
+            a {
+                font-size: 1.35rem;
+
+                @media screen and (width > $sm-screen) {
+                    font-size: 1rem;
+                }
+
+                &:hover {
+                    text-decoration: none;
+                }
+            }
+
+            &-mobile {
+                color: $color-secondary;
+                text-align: center;
+                font-weight: normal;
+                padding-top: 1em;
+
+                @media screen and (width > $mobile-menu-breakpoint) {
+                    display: none;
+                }
+
+                > a {
+                    display: block;
+                    margin-top: 1.5em;
+
+                    svg {
+                        height: 2.5rem;
+                        width: 2.5rem;
+                    }
+                }
+
+                .social-links {
+                    margin-top: 1.5rem;
+                }
+            }
+        }
+
+        .lang-selection {
+            display: flex;
+
+            @media screen and (width <= $mobile-menu-breakpoint) {
+                order: 0 !important;
+                padding: 2em 0;
+            }
+
+            .lang-button {
+                background: none;
+                border: none;
+                color: inherit;
+
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+
+            // Otherwize it doesn't display properly on Safari...
+            input {
+                font-weight: normal;
+            }
+            input.lang-selected {
+                font-weight: bold;
+            }
+
+            .lang-separator {
+                height: auto;
+                width: 2px;
+                margin: 0 0.3em;
+                background-color: $color-secondary;
+            }
+        }
+    }
+}
+
+// Hamburger menu
+.hamburger-icon {
+    cursor: pointer;
+    display: inline-block;
+    float: right;
+    padding: 2.5rem 2rem;
+    position: relative;
+    user-select: none;
+    z-index: 15;
+}
+
+.hamburger-icon .hamburger-slice {
+    background: white;
+    display: block;
+    height: 0.3em;
+    position: relative;
+    transition: background .2s ease-out;
+    width: 2em;
+}
+
+.hamburger-icon .hamburger-slice:before,
+.hamburger-icon .hamburger-slice:after {
+    background: white;
+    content: '';
+    display: block;
+    height: 100%;
+    position: absolute;
+    transition: all .2s ease-out;
+    width: 100%;
+}
+
+.hamburger-icon .hamburger-slice:before {
+    top: -0.75em;
+}
+
+.hamburger-icon .hamburger-slice:after {
+    top: 0.75em;
+}
+
+// Button
+.hamburger-toggle {
+    display: none;
+}
+
+.hamburger-toggle:checked ~ .hamburger-icon .hamburger-slice {
+    background: transparent;
+}
+
+.hamburger-toggle:checked ~ .hamburger-icon .hamburger-slice:before {
+    transform: rotate(-45deg);
+}
+
+.hamburger-toggle:checked ~ .hamburger-icon .hamburger-slice:after {
+    transform: rotate(45deg);
+}
+
+.hamburger-toggle:checked ~ .hamburger-icon:not(.steps) .hamburger-slice:before,
+.hamburger-toggle:checked ~ .hamburger-icon:not(.steps) .hamburger-slice:after {
+    top: 0;
+}
+
+// Prevent scroll when the menu is open
+@media screen and (width <= $mobile-menu-breakpoint) {
+    body:has(.hamburger-toggle:checked) {
+        overflow: hidden;
+    }
+}
+
+// Anchor utility
+.anchor {
+    scroll-margin-top: 108px;  // Navbar height
+    @media screen and (width <= $sm-screen) {
+        scroll-margin-top: 81px;
+    }
+}

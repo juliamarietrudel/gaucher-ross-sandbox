@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'css/team.css' %}">
+    <script type="text/javascript" defer="defer" src="{% static 'js/team.js' %}"></script>
+
+    <title>{% trans "Our team - Gaucher Ross - Law Firm" %}</title>
+
+    <meta property="og:title" content="{% trans 'Our team - Gaucher Ross - Law Firm' %}" />
+    <meta property="og:description" content="{% trans 'Gaucher Ross is the combination of experience and determination to make your rights triumph.' %}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://{{ request.META.HTTP_HOST }}{{ request.path }}" />
+    <meta property="og:image" content="http://{{ request.META.HTTP_HOST }}{% static 'images/opengraph.png' %}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+{% endblock %}
+
+{% block header %}
+    {% include 'partials/navbar.html' with class="scrolled spacer" %}
+{% endblock %}
+
+{% block content %}
+    {% include 'partials/team_details.html' %}
+{% endblock %}

@@ -1,0 +1,181 @@
+// Contact
+
+#contact {
+    display: flex;
+    color: $color-text-dark;
+    padding: 3rem 0 6rem 0;
+    margin: 0 5%;
+
+    @media screen and (width <= $xl-screen) {
+        margin: 0;
+    }
+    @media screen and (width <= $lg-screen) {
+        flex-wrap: wrap;
+        padding: 3rem 0;
+    }
+
+    .contact-column {
+        flex-basis: 50%;
+        padding: 0 3.75rem;
+        display: flex;
+        flex-direction: column;
+
+        @media screen and (width <= $lg-screen) {
+            flex-basis: 100%;
+
+            &:not(:last-child) {
+                margin-bottom: 2rem;
+            }
+        }
+
+        @media screen and (width <= $xs-screen) {
+            padding: 0 2rem;
+        }
+    }
+
+    .title {
+        @extend .h2;
+        margin: 2.5rem 0;
+
+        svg {
+            height: 5rem;
+            width: auto;
+
+            @media screen and (width <= $xs-screen) {
+                height: auto;
+                width: 75%;
+            }
+        }
+    }
+
+    .contact-details {
+        p {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            padding: 0.75rem 1.75rem;
+
+            @media screen and (width <= $lg-screen) {
+                font-size: 1.5rem;
+            }
+        }
+
+        .social-links {
+            a {
+                padding: 0;
+            }
+        }
+    }
+
+    #contact-map {
+        z-index: 5;
+        flex-grow: 5;
+
+        @media screen and (width <= $lg-screen) {
+            height: 35rem;
+        }
+
+        .leaflet-popup-content-wrapper {
+            border-radius: 0;
+
+            .leaflet-popup-content {
+                margin: 0.5rem;
+
+                .map-popup {
+                    text-align: center;
+                    font-size: 1.25rem;
+                    padding: 0.25rem;
+
+                    h4 {
+                        margin: 1rem 0 0.5rem 0;
+                        padding: 0 0.5rem;
+                    }
+
+                    a {
+                        color: $color-text-dark;
+                        margin: 0.5em 0;
+                    }
+                }
+            }
+        }
+
+        .leaflet-control-attribution a {
+            font-size: 0.75rem;
+        }
+    }
+}
+
+// Form
+#contact-form {
+	.form-line {
+	    margin: 0.5rem 0;
+
+	    input,textarea {
+	        display: block;
+	        background-color: $color-form-inputs;
+			color: $color-main;
+            font-weight: bold;
+	        width: 100%;
+	        padding: 1.75rem;
+	        border-radius: 0;
+            border: 0;
+	        border-bottom: 0.25rem solid $color-form-inputs;
+	        outline: none;
+	        resize: vertical;
+
+            @media screen and (width <= $sm-screen) {
+	            padding: 2.3rem;
+            }
+
+	        &:focus {
+	            border-bottom: 0.25rem solid $color-main;
+
+                &::placeholder {
+                    opacity: 25%;
+                }
+	        }
+
+            &::placeholder {
+                opacity: 1; /* Firefox */
+                font-size: 1.25rem;
+            }
+
+            &.error {
+                border-bottom: 0.25rem solid $color-error-light;
+                color: $color-error-light;
+            }
+	    }
+
+	    .field-error {
+	        display: inline-block;
+	        color: $color-error-light;
+            font-weight: bold;
+            padding-left: 2.3rem;
+            margin-top: 0.5rem;
+            margin-bottom: 1rem;
+            box-decoration-break: clone;
+
+            @media screen and (width <= $sm-screen) {
+                font-size: 12px;
+            }
+	    }
+	}
+
+	.send-button {
+        @extend .button-dark;
+
+        min-width: 24.5rem;
+        text-wrap: wrap;
+        margin-top: 1rem;
+        margin-right: 0;
+        text-align: center;
+
+        @media screen and (width <= $xs-screen) {
+            margin-top: 0;
+        }
+    }
+}
+
